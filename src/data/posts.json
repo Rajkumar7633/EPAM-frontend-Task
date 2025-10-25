@@ -1,0 +1,28 @@
+{
+  "posts": [
+    {
+      "id": 1,
+      "title": "Getting Started with Web Design",
+      "excerpt": "Learn the fundamentals of modern web design and create beautiful websites.",
+      "category": "design",
+      "date": "2025-01-15",
+      "content": "Full article content here..."
+    },
+    {
+      "id": 2,
+      "title": "JavaScript Best Practices",
+      "excerpt": "Master the best practices for writing clean and efficient JavaScript code.",
+      "category": "development",
+      "date": "2025-01-10",
+      "content": "Full article content here..."
+    },
+    {
+      "id": 3,
+      "title": "Responsive Design Tips",
+      "excerpt": "Create websites that look great on all devices with responsive design techniques.",
+      "category": "design",
+      "date": "2025-01-05",
+      "content": "Full article content here..."
+    }
+  ]
+}

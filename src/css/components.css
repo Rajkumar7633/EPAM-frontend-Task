@@ -1,0 +1,101 @@
+/* Slider Component */
+.slider-container {
+  position: relative;
+  overflow: hidden;
+}
+
+.slider {
+  display: flex;
+  transition: transform 0.5s ease-out;
+}
+
+.slide {
+  flex-shrink: 0;
+  width: 100%;
+}
+
+/* Tabs Component */
+.tab-button {
+  position: relative;
+  cursor: pointer;
+}
+
+.tab-button.active {
+  @apply border-blue-600 text-blue-600;
+}
+
+.tab-content {
+  animation: fadeIn 0.3s ease-in;
+}
+
+/* Accordion Component */
+.accordion-item {
+  transition: all 0.3s ease;
+}
+
+.accordion-header {
+  cursor: pointer;
+  user-select: none;
+}
+
+.accordion-header svg {
+  transition: transform 0.3s ease;
+}
+
+.accordion-item.active .accordion-header svg {
+  transform: rotate(180deg);
+}
+
+.accordion-content {
+  animation: slideDown 0.3s ease-out;
+}
+
+.accordion-content.hidden {
+  display: none;
+}
+
+/* Post Card */
+.post-card {
+  @apply border border-gray-200 rounded-lg overflow-hidden hover:shadow-lg transition-shadow;
+}
+
+.post-card img {
+  @apply w-full h-48 object-cover;
+}
+
+.post-card-content {
+  @apply p-6;
+}
+
+.post-card-title {
+  @apply text-xl font-bold mb-2 text-gray-900;
+}
+
+.post-card-excerpt {
+  @apply text-gray-600 mb-4;
+}
+
+.post-card-meta {
+  @apply text-sm text-gray-500;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    max-height: 0;
+  }
+  to {
+    opacity: 1;
+    max-height: 500px;
+  }
+}
