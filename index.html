@@ -1,1060 +1,1871 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Travila - Travel & Car Rental</title>
     <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="src/css/tailwind.css">
-    <link rel="stylesheet" href="src/css/components.css">
-    <link rel="stylesheet" href="src/css/utilities.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="src/css/tailwind.css" />
+    <link rel="stylesheet" href="src/css/components.css" />
+    <link rel="stylesheet" href="src/css/utilities.css" />
     <style>
-      html, body { font-family: 'Inter', ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji"; }
+      html,
+      body {
+        font-family:
+          "Inter",
+          ui-sans-serif,
+          system-ui,
+          -apple-system,
+          Segoe UI,
+          Roboto,
+          Helvetica,
+          Arial,
+          "Apple Color Emoji",
+          "Segoe UI Emoji";
+      }
     </style>
-</head>
+  </head>
 
-<body class="bg-white text-gray-900">
+  <body class="bg-white text-gray-900">
     <!-- Top Bar -->
     <div class="bg-slate-900 text-gray-100 text-[13px] px-4">
-        <div class="w-full grid grid-cols-[auto_1fr_auto] items-center h-9">
-            <!-- Left: contacts -->
-            <div class="flex items-center gap-4">
-                <span class="flex items-center gap-2">
-                    <svg class="w-4 h-4 opacity-90" viewBox="0 0 24 24" fill="currentColor">
-                        <path
-                            d="M2 4a2 2 0 012-2h3a1 1 0 011 .76l.8 3.2a1 1 0 01-.27.98l-1.7 1.7a16 16 0 007.92 7.92l1.7-1.7a1 1 0 01.98-.27l3.2.8a1 1 0 01.76 1V20a2 2 0 01-2 2h-1C9.163 22 2 14.837 2 6V5a1 1 0 011-1z" />
-                    </svg>
-                    +1 222 555 33-99
-                </span>
-                <span class="w-px h-4 bg-white/20"></span>
-                <span class="flex items-center gap-2">
-                    <svg class="w-4 h-4 opacity-90" viewBox="0 0 24 24" fill="currentColor">
-                        <path
-                            d="M2.25 6.75A2.25 2.25 0 014.5 4.5h15a2.25 2.25 0 012.25 2.25v10.5A2.25 2.25 0 0119.5 19.5h-15A2.25 2.25 0 012.25 17.25V6.75zM4.5 7.5l7.5 5.25L19.5 7.5" />
-                    </svg>
-                    support@travila.com
-                </span>
-            </div>
-            <!-- Center: announcement -->
-            <div class="hidden md:flex items-center justify-center gap-2 text-gray-200">
-                <span class="inline-flex items-center justify-center w-4 h-4 rounded-full bg-blue-500/20"><span
-                        class="text-[10px]">🌐</span></span>
-                <span class="truncate">Unlock the Magic of Travel with Travila - Your Gateway to Extraordinary
-                    Experiences</span>
-            </div>
-            <!-- Right: CTA -->
-            <div class="flex items-center justify-end gap-2">
-                <a href="#" class="text-yellow-400 hover:text-yellow-300 font-medium">Get This Now →</a>
-            </div>
+      <div class="w-full grid grid-cols-[auto_1fr_auto] items-center h-9">
+        <!-- Left: contacts -->
+        <div class="flex items-center gap-4">
+          <span class="flex items-center gap-2">
+            <svg
+              class="w-4 h-4 opacity-90"
+              viewBox="0 0 24 24"
+              fill="currentColor"
+            >
+              <path
+                d="M2 4a2 2 0 012-2h3a1 1 0 011 .76l.8 3.2a1 1 0 01-.27.98l-1.7 1.7a16 16 0 007.92 7.92l1.7-1.7a1 1 0 01.98-.27l3.2.8a1 1 0 01.76 1V20a2 2 0 01-2 2h-1C9.163 22 2 14.837 2 6V5a1 1 0 011-1z"
+              />
+            </svg>
+            +1 222 555 33-99
+          </span>
+          <span class="w-px h-4 bg-white/20"></span>
+          <span class="flex items-center gap-2">
+            <svg
+              class="w-4 h-4 opacity-90"
+              viewBox="0 0 24 24"
+              fill="currentColor"
+            >
+              <path
+                d="M2.25 6.75A2.25 2.25 0 014.5 4.5h15a2.25 2.25 0 012.25 2.25v10.5A2.25 2.25 0 0119.5 19.5h-15A2.25 2.25 0 012.25 17.25V6.75zM4.5 7.5l7.5 5.25L19.5 7.5"
+              />
+            </svg>
+            support@travila.com
+          </span>
         </div>
+        <!-- Center: announcement -->
+        <div
+          class="hidden md:flex items-center justify-center gap-2 text-gray-200"
+        >
+          <span
+            class="inline-flex items-center justify-center w-4 h-4 rounded-full bg-blue-500/20"
+            ><span class="text-[10px]">🌐</span></span
+          >
+          <span class="truncate"
+            >Unlock the Magic of Travel with Travila - Your Gateway to
+            Extraordinary Experiences</span
+          >
+        </div>
+        <!-- Right: CTA -->
+        <div class="flex items-center justify-end gap-2">
+          <a href="#" class="text-yellow-400 hover:text-yellow-300 font-medium"
+            >Get This Now →</a
+          >
+        </div>
+      </div>
     </div>
 
     <!-- Navigation -->
-    <nav class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-gray-200 shadow-sm">
-        <div class="w-full px-4 sm:px-6 lg:px-8">
-            <div class="flex justify-between items-center h-16">
-                <!-- Brand -->
-                <div class="flex items-center gap-2">
-                    <div class="w-8 h-8 bg-yellow-400 rounded-full flex items-center justify-center font-bold">T</div>
-                    <h1 class="text-2xl font-bold text-gray-900 flex items-baseline gap-1">Travila<span
-                            class="text-xs font-medium text-gray-500 align-top">• Home</span></h1>
-                </div>
-                <!-- Menu -->
-                <div class="hidden md:flex items-center gap-6 text-[15px]">
-                    <a href="#" class="text-gray-900 font-medium">Home</a>
-                    <button class="flex items-center gap-1 text-gray-700 hover:text-gray-900">
-                        Tours
-                        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
-                        </svg>
-                    </button>
-                    <button class="flex items-center gap-1 text-gray-700 hover:text-gray-900">
-                        Destinations
-                        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
-                        </svg>
-                    </button>
-                    <button class="flex items-center gap-1 text-gray-700 hover:text-gray-900">
-                        Activities
-                        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
-                        </svg>
-                    </button>
-                    <button class="flex items-center gap-1 text-gray-700 hover:text-gray-900">
-                        Hotel
-                        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
-                        </svg>
-                    </button>
-                    <button class="flex items-center gap-1 text-gray-700 hover:text-gray-900">
-                        Rental
-                        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
-                        </svg>
-                    </button>
-                    <button class="flex items-center gap-1 text-gray-700 hover:text-gray-900">
-                        Tickets
-                        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
-                        </svg>
-                    </button>
-                    <button class="flex items-center gap-1 text-gray-700 hover:text-gray-900">
-                        Pages
-                        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
-                        </svg>
-                    </button>
-                    <a href="#" class="text-gray-700 hover:text-gray-900">Blog</a>
-                    <a href="#" class="text-gray-700 hover:text-gray-900">Contact</a>
-                </div>
-                <!-- Right Controls -->
-                <div class="hidden md:flex items-center gap-4">
-                    <button class="flex items-center gap-2 text-gray-700 hover:text-gray-900">
-                        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2 12h20" />
-                        </svg>
-                        <span>EN</span>
-                    </button>
-                    <div class="h-5 w-px bg-gray-200"></div>
-                    <button class="flex items-center gap-1 text-gray-700 hover:text-gray-900">
-                        USD
-                        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
-                        </svg>
-                    </button>
-                    <button
-                        class="md:block bg-gray-900 text-white px-5 py-2.5 rounded-lg font-semibold shadow-lg hover:shadow-xl hover:bg-gray-800 transition leading-none">Become
-                        Local Expert</button>
-                    <button class="p-0.5 rounded-md border border-gray-200 hover:bg-gray-50 shadow-sm">
-                        <span class="sr-only">Apps</span>
-                        <div class="w-9 h-9 bg-yellow-400 rounded-md grid place-items-center">
-                            <svg class="w-4.5 h-4.5 text-gray-900" viewBox="0 0 20 20" fill="currentColor">
-                                <circle cx="4" cy="4" r="1.5" />
-                                <circle cx="10" cy="4" r="1.5" />
-                                <circle cx="16" cy="4" r="1.5" />
-                                <circle cx="4" cy="10" r="1.5" />
-                                <circle cx="10" cy="10" r="1.5" />
-                                <circle cx="16" cy="10" r="1.5" />
-                                <circle cx="4" cy="16" r="1.5" />
-                                <circle cx="10" cy="16" r="1.5" />
-                                <circle cx="16" cy="16" r="1.5" />
-                            </svg>
-                        </div>
-                    </button>
-                </div>
-                <!-- Mobile Menu Button -->
-                <button id="mobileMenuBtn" class="md:hidden p-2">
-                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                            d="M4 6h16M4 12h16M4 18h16"></path>
-                    </svg>
-                </button>
+    <nav
+      class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-gray-200 shadow-sm"
+    >
+      <div class="w-full px-4 sm:px-6 lg:px-8">
+        <div class="flex justify-between items-center h-16">
+          <!-- Brand -->
+          <div class="flex items-center gap-2">
+            <div
+              class="w-8 h-8 bg-yellow-400 rounded-full flex items-center justify-center font-bold"
+            >
+              T
             </div>
+            <h1
+              class="text-2xl font-bold text-gray-900 flex items-baseline gap-1"
+            >
+              Travila<span class="text-xs font-medium text-gray-500 align-top"
+                >• Home</span
+              >
+            </h1>
+          </div>
+          <!-- Menu -->
+          <div class="hidden md:flex items-center gap-6 text-[15px]">
+            <a href="#" class="text-gray-900 font-medium">Home</a>
+            <button
+              class="flex items-center gap-1 text-gray-700 hover:text-gray-900"
+            >
+              Tours
+              <svg
+                class="w-4 h-4"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M19 9l-7 7-7-7"
+                />
+              </svg>
+            </button>
+            <button
+              class="flex items-center gap-1 text-gray-700 hover:text-gray-900"
+            >
+              Destinations
+              <svg
+                class="w-4 h-4"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M19 9l-7 7-7-7"
+                />
+              </svg>
+            </button>
+            <button
+              class="flex items-center gap-1 text-gray-700 hover:text-gray-900"
+            >
+              Activities
+              <svg
+                class="w-4 h-4"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M19 9l-7 7-7-7"
+                />
+              </svg>
+            </button>
+            <button
+              class="flex items-center gap-1 text-gray-700 hover:text-gray-900"
+            >
+              Hotel
+              <svg
+                class="w-4 h-4"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M19 9l-7 7-7-7"
+                />
+              </svg>
+            </button>
+            <button
+              class="flex items-center gap-1 text-gray-700 hover:text-gray-900"
+            >
+              Rental
+              <svg
+                class="w-4 h-4"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M19 9l-7 7-7-7"
+                />
+              </svg>
+            </button>
+            <button
+              class="flex items-center gap-1 text-gray-700 hover:text-gray-900"
+            >
+              Tickets
+              <svg
+                class="w-4 h-4"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M19 9l-7 7-7-7"
+                />
+              </svg>
+            </button>
+            <button
+              class="flex items-center gap-1 text-gray-700 hover:text-gray-900"
+            >
+              Pages
+              <svg
+                class="w-4 h-4"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M19 9l-7 7-7-7"
+                />
+              </svg>
+            </button>
+            <a href="#" class="text-gray-700 hover:text-gray-900">Blog</a>
+            <a href="#" class="text-gray-700 hover:text-gray-900">Contact</a>
+          </div>
+          <!-- Right Controls -->
+          <div class="hidden md:flex items-center gap-4">
+            <button
+              class="flex items-center gap-2 text-gray-700 hover:text-gray-900"
+            >
+              <svg
+                class="w-5 h-5"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"
+                />
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M2 12h20"
+                />
+              </svg>
+              <span>EN</span>
+            </button>
+            <div class="h-5 w-px bg-gray-200"></div>
+            <button
+              class="flex items-center gap-1 text-gray-700 hover:text-gray-900"
+            >
+              USD
+              <svg
+                class="w-4 h-4"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M19 9l-7 7-7-7"
+                />
+              </svg>
+            </button>
+            <button
+              class="md:block bg-gray-900 text-white px-5 py-2.5 rounded-lg font-semibold shadow-lg hover:shadow-xl hover:bg-gray-800 transition leading-none"
+            >
+              Become Local Expert
+            </button>
+            <button
+              class="p-0.5 rounded-md border border-gray-200 hover:bg-gray-50 shadow-sm"
+            >
+              <span class="sr-only">Apps</span>
+              <div
+                class="w-9 h-9 bg-yellow-400 rounded-md grid place-items-center"
+              >
+                <svg
+                  class="w-4.5 h-4.5 text-gray-900"
+                  viewBox="0 0 20 20"
+                  fill="currentColor"
+                >
+                  <circle cx="4" cy="4" r="1.5" />
+                  <circle cx="10" cy="4" r="1.5" />
+                  <circle cx="16" cy="4" r="1.5" />
+                  <circle cx="4" cy="10" r="1.5" />
+                  <circle cx="10" cy="10" r="1.5" />
+                  <circle cx="16" cy="10" r="1.5" />
+                  <circle cx="4" cy="16" r="1.5" />
+                  <circle cx="10" cy="16" r="1.5" />
+                  <circle cx="16" cy="16" r="1.5" />
+                </svg>
+              </div>
+            </button>
+          </div>
+          <!-- Mobile Menu Button -->
+          <button id="mobileMenuBtn" class="md:hidden p-2">
+            <svg
+              class="w-6 h-6"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M4 6h16M4 12h16M4 18h16"
+              ></path>
+            </svg>
+          </button>
         </div>
+      </div>
     </nav>
 
     <!-- Hero Section -->
-    <section class="relative bg-gradient-to-r from-gray-50 to-gray-100 py-12 md:py-20">
-        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid md:grid-cols-2 gap-8 items-center">
-                <!-- Left Content -->
-                <div>
-                    <div class="inline-block bg-yellow-100 text-yellow-800 px-4 py-2 rounded-full mb-6 font-semibold">
-                        🌍 Explore the World
-                    </div>
-                    <h1 class="text-4xl md:text-5xl font-bold mb-4 leading-tight">Unveil the Beauty of the World Every
-                        Day</h1>
-                    <p class="text-gray-600 text-lg mb-8">Travel Without Limits Browse, Book, Explore</p>
-                    <div class="flex gap-4 mb-8 items-center">
-                        <a href="#" class="inline-block"><img src="public/googleplay.png" alt="Get it on Google Play"
-                                class="h-12 w-auto"></a>
-                        <a href="#" class="inline-block"><img src="public/appstore.png" alt="Download on the App Store"
-                                class="h-12 w-auto"></a>
-                    </div>
-                </div>
-                <!-- Right Image -->
-                <div class="relative pointer-events-none">
-                    <img src="public/image.png" alt="Pattern"
-                        class="absolute left-2 md:left-6 top-6 md:top-10 w-20 md:w-28 opacity-70 z-0">
-                    <img src="public/car1.png" alt="SUV Car"
-                        class="w-full object-contain drop-shadow-2xl relative z-10 max-h-[420px] md:max-h-[520px] mx-auto md:ml-auto">
-                    <div class="absolute top-10 right-10 w-32 h-32 bg-gray-300 rounded-full opacity-20 z-0"></div>
-                </div>
+    <section
+      class="relative bg-gradient-to-r from-gray-50 to-gray-100 py-12 md:py-20"
+    >
+      <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid md:grid-cols-2 gap-8 items-center">
+          <!-- Left Content -->
+          <div>
+            <div
+              class="inline-block bg-yellow-100 text-yellow-800 px-4 py-2 rounded-full mb-6 font-semibold"
+            >
+              🌍 Explore the World
             </div>
+            <h1 class="text-4xl md:text-5xl font-bold mb-4 leading-tight">
+              Unveil the Beauty of the World Every Day
+            </h1>
+            <p class="text-gray-600 text-lg mb-8">
+              Travel Without Limits Browse, Book, Explore
+            </p>
+            <div class="flex gap-4 mb-8 items-center">
+              <a href="#" class="inline-block"
+                ><img
+                  src="public/googleplay.png"
+                  alt="Get it on Google Play"
+                  class="h-12 w-auto"
+              /></a>
+              <a href="#" class="inline-block"
+                ><img
+                  src="public/appstore.png"
+                  alt="Download on the App Store"
+                  class="h-12 w-auto"
+              /></a>
+            </div>
+          </div>
+          <!-- Right Image -->
+          <div class="relative pointer-events-none">
+            <img
+              src="public/image.png"
+              alt="Pattern"
+              class="absolute left-2 md:left-6 top-6 md:top-10 w-20 md:w-28 opacity-70 z-0"
+            />
+            <img
+              src="public/car1.png"
+              alt="SUV Car"
+              class="w-full object-contain drop-shadow-2xl relative z-10 max-h-[420px] md:max-h-[520px] mx-auto md:ml-auto"
+            />
+            <div
+              class="absolute top-10 right-10 w-32 h-32 bg-gray-300 rounded-full opacity-20 z-0"
+            ></div>
+          </div>
         </div>
+      </div>
     </section>
 
     <!-- Booking Form -->
     <section class="bg-transparent py-8 -mt-10 md:-mt-12 relative z-10">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div
-                class="bg-white/95 backdrop-blur rounded-2xl md:rounded-3xl border border-gray-100 shadow-xl shadow-gray-200/40 p-5 md:p-6">
-                <!-- Tabs -->
-                <div class="flex items-center gap-4 mb-6 md:mb-7">
-                    <button
-                        class="tab-button px-4 py-1.5 rounded-full bg-gray-900 text-white text-sm font-semibold shadow-sm"
-                        data-tab="tours">Tours</button>
-                    <button
-                        class="tab-button px-4 py-1.5 rounded-full text-gray-700 hover:bg-gray-100 text-sm font-semibold"
-                        data-tab="hotels">Hotels</button>
-                    <button
-                        class="tab-button px-4 py-1.5 rounded-full text-gray-700 hover:bg-gray-100 text-sm font-semibold"
-                        data-tab="tickets">Tickets</button>
-                    <button
-                        class="tab-button px-4 py-1.5 rounded-full text-gray-700 hover:bg-gray-100 text-sm font-semibold"
-                        data-tab="rental">Rental</button>
-                    <button
-                        class="tab-button px-4 py-1.5 rounded-full text-gray-700 hover:bg-gray-100 text-sm font-semibold"
-                        data-tab="activities">Activities</button>
-                    <div class="ml-auto text-sm text-gray-500">Need some help? <a href="#"
-                            class="text-gray-900 font-semibold">Contact us</a></div>
-                </div>
-
-                <!-- Form Fields -->
-                <div class="grid md:grid-cols-5 gap-4 items-end">
-                    <div class="md:pr-4 md:border-r md:border-gray-200">
-                        <label class="block text-xs md:text-sm font-semibold text-gray-700 mb-2">Location</label>
-                        <div class="relative">
-                            <span class="absolute left-3 top-1/2 -translate-y-1/2 text-gray-400">📍</span>
-                            <select
-                                class="w-full h-11 pl-9 pr-8 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-gray-900 bg-white">
-                                <option>New York, USA</option>
-                                <option>Los Angeles, USA</option>
-                                <option>Miami, USA</option>
-                            </select>
-                        </div>
-                    </div>
-                    <div class="md:pr-4 md:border-r md:border-gray-200">
-                        <label class="block text-xs md:text-sm font-semibold text-gray-700 mb-2">Check-in</label>
-                        <div class="relative">
-                            <span class="absolute left-3 top-1/2 -translate-y-1/2 text-gray-400">📅</span>
-                            <input type="date"
-                                class="w-full h-11 pl-9 pr-3 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-gray-900"
-                                value="2024-01-02">
-                        </div>
-                    </div>
-                    <div class="md:pr-4 md:border-r md:border-gray-200">
-                        <label class="block text-xs md:text-sm font-semibold text-gray-700 mb-2">Check-out</label>
-                        <div class="relative">
-                            <span class="absolute left-3 top-1/2 -translate-y-1/2 text-gray-400">📅</span>
-                            <input type="date"
-                                class="w-full h-11 pl-9 pr-3 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-gray-900"
-                                value="2024-01-02">
-                        </div>
-                    </div>
-                    <div class="md:pr-4">
-                        <label class="block text-xs md:text-sm font-semibold text-gray-700 mb-2">Guests</label>
-                        <div class="relative">
-                            <span class="absolute left-3 top-1/2 -translate-y-1/2 text-gray-400">👥</span>
-                            <select
-                                class="w-full h-11 pl-9 pr-8 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-gray-900">
-                                <option>2 adults, 2 children</option>
-                                <option>1 adult, 1 child</option>
-                                <option>3 adults</option>
-                            </select>
-                        </div>
-                    </div>
-                    <button
-                        class="w-full h-11 bg-gray-900 text-white rounded-full font-semibold hover:bg-gray-800 transition flex items-center justify-center gap-2 shadow-md">
-                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
-                        </svg>
-                        Search
-                    </button>
-                </div>
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div
+          class="bg-white/95 backdrop-blur rounded-2xl md:rounded-3xl border border-gray-100 shadow-xl shadow-gray-200/40 p-5 md:p-6"
+        >
+          <!-- Tabs -->
+          <div class="flex items-center gap-4 mb-6 md:mb-7">
+            <button
+              class="tab-button px-4 py-1.5 rounded-full bg-gray-900 text-white text-sm font-semibold shadow-sm"
+              data-tab="tours"
+            >
+              Tours
+            </button>
+            <button
+              class="tab-button px-4 py-1.5 rounded-full text-gray-700 hover:bg-gray-100 text-sm font-semibold"
+              data-tab="hotels"
+            >
+              Hotels
+            </button>
+            <button
+              class="tab-button px-4 py-1.5 rounded-full text-gray-700 hover:bg-gray-100 text-sm font-semibold"
+              data-tab="tickets"
+            >
+              Tickets
+            </button>
+            <button
+              class="tab-button px-4 py-1.5 rounded-full text-gray-700 hover:bg-gray-100 text-sm font-semibold"
+              data-tab="rental"
+            >
+              Rental
+            </button>
+            <button
+              class="tab-button px-4 py-1.5 rounded-full text-gray-700 hover:bg-gray-100 text-sm font-semibold"
+              data-tab="activities"
+            >
+              Activities
+            </button>
+            <div class="ml-auto text-sm text-gray-500">
+              Need some help?
+              <a href="#" class="text-gray-900 font-semibold">Contact us</a>
             </div>
+          </div>
+
+          <!-- Form Fields -->
+          <div class="grid md:grid-cols-5 gap-4 items-end">
+            <div class="md:pr-4 md:border-r md:border-gray-200">
+              <label
+                class="block text-xs md:text-sm font-semibold text-gray-700 mb-2"
+                >Location</label
+              >
+              <div class="relative">
+                <span
+                  class="absolute left-3 top-1/2 -translate-y-1/2 text-gray-400"
+                  >📍</span
+                >
+                <select
+                  class="w-full h-11 pl-9 pr-8 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-gray-900 bg-white"
+                >
+                  <option>New York, USA</option>
+                  <option>Los Angeles, USA</option>
+                  <option>Miami, USA</option>
+                </select>
+              </div>
+            </div>
+            <div class="md:pr-4 md:border-r md:border-gray-200">
+              <label
+                class="block text-xs md:text-sm font-semibold text-gray-700 mb-2"
+                >Check-in</label
+              >
+              <div class="relative">
+                <span
+                  class="absolute left-3 top-1/2 -translate-y-1/2 text-gray-400"
+                  >📅</span
+                >
+                <input
+                  type="date"
+                  class="w-full h-11 pl-9 pr-3 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-gray-900"
+                  value="2024-01-02"
+                />
+              </div>
+            </div>
+            <div class="md:pr-4 md:border-r md:border-gray-200">
+              <label
+                class="block text-xs md:text-sm font-semibold text-gray-700 mb-2"
+                >Check-out</label
+              >
+              <div class="relative">
+                <span
+                  class="absolute left-3 top-1/2 -translate-y-1/2 text-gray-400"
+                  >📅</span
+                >
+                <input
+                  type="date"
+                  class="w-full h-11 pl-9 pr-3 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-gray-900"
+                  value="2024-01-02"
+                />
+              </div>
+            </div>
+            <div class="md:pr-4">
+              <label
+                class="block text-xs md:text-sm font-semibold text-gray-700 mb-2"
+                >Guests</label
+              >
+              <div class="relative">
+                <span
+                  class="absolute left-3 top-1/2 -translate-y-1/2 text-gray-400"
+                  >👥</span
+                >
+                <select
+                  class="w-full h-11 pl-9 pr-8 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-gray-900"
+                >
+                  <option>2 adults, 2 children</option>
+                  <option>1 adult, 1 child</option>
+                  <option>3 adults</option>
+                </select>
+              </div>
+            </div>
+            <button
+              class="w-full h-11 bg-gray-900 text-white rounded-full font-semibold hover:bg-gray-800 transition flex items-center justify-center gap-2 shadow-md"
+            >
+              <svg
+                class="w-5 h-5"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"
+                ></path>
+              </svg>
+              Search
+            </button>
+          </div>
         </div>
+      </div>
     </section>
 
     <!-- Recent Launched Cars -->
     <section class="py-16 md:py-24 bg-white">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex justify-between items-center mb-12">
-                <div>
-                    <h2 class="text-3xl md:text-4xl font-bold mb-2">Recent Launched Cars</h2>
-                    <p class="text-gray-600">The world's leading car brands</p>
-                </div>
-                <div class="flex gap-2">
-                    <button class="p-2 border border-gray-200 rounded-full hover:bg-gray-50 transition">
-                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7">
-                            </path>
-                        </svg>
-                    </button>
-                    <button class="p-2 border border-gray-200 rounded-full hover:bg-gray-50 transition">
-                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7">
-                            </path>
-                        </svg>
-                    </button>
-                </div>
-            </div>
-            <!-- Cars Grid -->
-            <div class="grid md:grid-cols-3 gap-6">
-                <!-- Card template start -->
-                <div
-                    class="bg-white rounded-3xl border border-gray-100 shadow-sm hover:shadow-md transition overflow-hidden">
-                    <div class="relative bg-transparent">
-                        <img src="public/car2.png" alt="Car" class="w-full h-72 object-contain p-3">
-                        <button
-                            class="absolute top-3 right-3 bg-white/90 backdrop-blur rounded-full p-2 border border-gray-200 hover:bg-white transition">
-                            <svg class="w-5 h-5 text-gray-600" viewBox="0 0 24 24" fill="currentColor">
-                                <path
-                                    d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
-                            </svg>
-                        </button>
-                    </div>
-                    <div class="p-5">
-                        <div class="mb-3">
-                            <span
-                                class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-gray-100 text-gray-700 text-xs">★
-                                4.96 <span class="text-gray-500">(572 reviews)</span></span>
-                        </div>
-                        <h3 class="text-lg font-bold mb-1">California Sunset/Twilight Boat Cruise</h3>
-                        <p class="text-gray-600 text-sm mb-4 flex items-center gap-2"><span>📍</span> Manchester,
-                            England</p>
-                        <div class="border-t border-gray-100 pt-4 mt-2">
-                            <div class="flex gap-6 text-sm text-gray-600 mb-3">
-                                <span>🚗 25,500 miles</span>
-                                <span>⚙️ Automatic</span>
-                            </div>
-                            <div class="flex gap-6 text-sm text-gray-600 mb-5">
-                                <span>⛽ Diesel</span>
-                                <span>👥 7 seats</span>
-                            </div>
-                            <div class="flex items-center justify-between">
-                                <div>
-                                    <span class="text-gray-600 text-sm">from</span>
-                                    <p class="text-2xl font-bold">$48.25</p>
-                                </div>
-                                <button
-                                    class="px-4 py-2 rounded-full bg-gray-900 text-white text-sm font-semibold hover:bg-gray-800 transition">Book
-                                    Now</button>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div
-                    class="bg-white rounded-3xl border border-gray-100 shadow-sm hover:shadow-md transition overflow-hidden">
-                    <div class="relative bg-transparent">
-                        <img src="public/car3.png" alt="Car" class="w-full h-72 object-contain p-3">
-                        <button
-                            class="absolute top-3 right-3 bg-white/90 backdrop-blur rounded-full p-2 border border-gray-200 hover:bg-white transition">
-                            <svg class="w-5 h-5 text-gray-600" viewBox="0 0 24 24" fill="currentColor">
-                                <path
-                                    d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
-                            </svg>
-                        </button>
-                    </div>
-                    <div class="p-5">
-                        <div class="mb-3">
-                            <span
-                                class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-gray-100 text-gray-700 text-xs">★
-                                4.96 <span class="text-gray-500">(572 reviews)</span></span>
-                        </div>
-                        <h3 class="text-lg font-bold mb-1">NYC: Food Tastings and Culture Tour</h3>
-                        <p class="text-gray-600 text-sm mb-4 flex items-center gap-2"><span>📍</span> Manchester,
-                            England</p>
-                        <div class="border-t border-gray-100 pt-4 mt-2">
-                            <div class="flex gap-6 text-sm text-gray-600 mb-3">
-                                <span>🚗 25,100 miles</span>
-                                <span>⚙️ Automatic</span>
-                            </div>
-                            <div class="flex gap-6 text-sm text-gray-600 mb-5">
-                                <span>⛽ Diesel</span>
-                                <span>👥 7 seats</span>
-                            </div>
-                            <div class="flex items-center justify-between">
-                                <div>
-                                    <span class="text-gray-600 text-sm">from</span>
-                                    <p class="text-2xl font-bold">$17.32</p>
-                                </div>
-                                <button
-                                    class="px-4 py-2 rounded-full bg-gray-900 text-white text-sm font-semibold hover:bg-gray-800 transition">Book
-                                    Now</button>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div
-                    class="bg-white rounded-3xl border border-gray-100 shadow-sm hover:shadow-md transition overflow-hidden">
-                    <div class="relative bg-transparent">
-                        <img src="public/car4.png" alt="Car" class="w-full h-72 object-contain p-3">
-                        <button
-                            class="absolute top-3 right-3 bg-white/90 backdrop-blur rounded-full p-2 border border-gray-200 hover:bg-white transition">
-                            <svg class="w-5 h-5 text-gray-600" viewBox="0 0 24 24" fill="currentColor">
-                                <path
-                                    d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
-                            </svg>
-                        </button>
-                    </div>
-                    <div class="p-5">
-                        <div class="mb-3">
-                            <span
-                                class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-gray-100 text-gray-700 text-xs">★
-                                4.96 <span class="text-gray-500">(572 reviews)</span></span>
-                        </div>
-                        <h3 class="text-lg font-bold mb-1">Grand Canyon Horseshoe Bend 2 days</h3>
-                        <p class="text-gray-600 text-sm mb-4 flex items-center gap-2"><span>📍</span> Manchester,
-                            England</p>
-                        <div class="border-t border-gray-100 pt-4 mt-2">
-                            <div class="flex gap-6 text-sm text-gray-600 mb-3">
-                                <span>🚗 25,100 miles</span>
-                                <span>⚙️ Automatic</span>
-                            </div>
-                            <div class="flex gap-6 text-sm text-gray-600 mb-5">
-                                <span>⛽ Diesel</span>
-                                <span>👥 7 seats</span>
-                            </div>
-                            <div class="flex items-center justify-between">
-                                <div>
-                                    <span class="text-gray-600 text-sm">from</span>
-                                    <p class="text-2xl font-bold">$15.63</p>
-                                </div>
-                                <button
-                                    class="px-4 py-2 rounded-full bg-gray-900 text-white text-sm font-semibold hover:bg-gray-800 transition">Book
-                                    Now</button>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div
-                    class="bg-white rounded-3xl border border-gray-100 shadow-sm hover:shadow-md transition overflow-hidden">
-                    <div class="relative bg-transparent">
-                        <img src="public/car5.png" alt="Car" class="w-full h-72 object-contain p-3">
-                        <button
-                            class="absolute top-3 right-3 bg-white/90 backdrop-blur rounded-full p-2 border border-gray-200 hover:bg-white transition">
-                            <svg class="w-5 h-5 text-gray-600" viewBox="0 0 24 24" fill="currentColor">
-                                <path
-                                    d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
-                            </svg>
-                        </button>
-                    </div>
-                    <div class="p-5">
-                        <div class="mb-3">
-                            <span
-                                class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-gray-100 text-gray-700 text-xs">★
-                                4.96 <span class="text-gray-500">(572 reviews)</span></span>
-                        </div>
-                        <h3 class="text-lg font-bold mb-1">Model S Performance</h3>
-                        <p class="text-gray-600 text-sm mb-4 flex items-center gap-2"><span>📍</span> Manchester,
-                            England</p>
-                        <div class="border-t border-gray-100 pt-4 mt-2">
-                            <div class="flex gap-6 text-sm text-gray-600 mb-3">
-                                <span>🚗 12,300 miles</span>
-                                <span>⚙️ Automatic</span>
-                            </div>
-                            <div class="flex gap-6 text-sm text-gray-600 mb-5">
-                                <span>⛽ Electric</span>
-                                <span>👥 5 seats</span>
-                            </div>
-                            <div class="flex items-center justify-between">
-                                <div>
-                                    <span class="text-gray-600 text-sm">from</span>
-                                    <p class="text-2xl font-bold">$65.00</p>
-                                </div>
-                                <button
-                                    class="px-4 py-2 rounded-full bg-gray-900 text-white text-sm font-semibold hover:bg-gray-800 transition">Book
-                                    Now</button>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div
-                    class="bg-white rounded-3xl border border-gray-100 shadow-sm hover:shadow-md transition overflow-hidden">
-                    <div class="relative bg-transparent">
-                        <img src="public/car6.png" alt="Car" class="w-full h-72 object-contain p-3">
-                        <button
-                            class="absolute top-3 right-3 bg-white/90 backdrop-blur rounded-full p-2 border border-gray-200 hover:bg-white transition">
-                            <svg class="w-5 h-5 text-gray-600" viewBox="0 0 24 24" fill="currentColor">
-                                <path
-                                    d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
-                            </svg>
-                        </button>
-                    </div>
-                    <div class="p-5">
-                        <div class="mb-3">
-                            <span
-                                class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-gray-100 text-gray-700 text-xs">★
-                                4.96 <span class="text-gray-500">(572 reviews)</span></span>
-                        </div>
-                        <h3 class="text-lg font-bold mb-1">Audi Q7 Quattro</h3>
-                        <p class="text-gray-600 text-sm mb-4 flex items-center gap-2"><span>📍</span> Manchester,
-                            England</p>
-                        <div class="border-t border-gray-100 pt-4 mt-2">
-                            <div class="flex gap-6 text-sm text-gray-600 mb-3">
-                                <span>🚗 8,900 miles</span>
-                                <span>⚙️ Automatic</span>
-                            </div>
-                            <div class="flex gap-6 text-sm text-gray-600 mb-5">
-                                <span>⛽ Diesel</span>
-                                <span>👥 7 seats</span>
-                            </div>
-                            <div class="flex items-center justify-between">
-                                <div>
-                                    <span class="text-gray-600 text-sm">from</span>
-                                    <p class="text-2xl font-bold">$72.00</p>
-                                </div>
-                                <button
-                                    class="px-4 py-2 rounded-full bg-gray-900 text-white text-sm font-semibold hover:bg-gray-800 transition">Book
-                                    Now</button>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div
-                    class="bg-white rounded-3xl border border-gray-100 shadow-sm hover:shadow-md transition overflow-hidden">
-                    <div class="relative bg-transparent">
-                        <img src="public/car7.png" alt="Car" class="w-full h-72 object-contain p-3">
-                        <button
-                            class="absolute top-3 right-3 bg-white/90 backdrop-blur rounded-full p-2 border border-gray-200 hover:bg-white transition">
-                            <svg class="w-5 h-5 text-gray-600" viewBox="0 0 24 24" fill="currentColor">
-                                <path
-                                    d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
-                            </svg>
-                        </button>
-                    </div>
-                    <div class="p-5">
-                        <div class="mb-3">
-                            <span
-                                class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-gray-100 text-gray-700 text-xs">★
-                                4.96 <span class="text-gray-500">(572 reviews)</span></span>
-                        </div>
-                        <h3 class="text-lg font-bold mb-1">Explorer Sport Utility</h3>
-                        <p class="text-gray-600 text-sm mb-4 flex items-center gap-2"><span>📍</span> Manchester,
-                            England</p>
-                        <div class="border-t border-gray-100 pt-4 mt-2">
-                            <div class="flex gap-6 text-sm text-gray-600 mb-3">
-                                <span>🚗 10,500 miles</span>
-                                <span>⚙️ Automatic</span>
-                            </div>
-                            <div class="flex gap-6 text-sm text-gray-600 mb-5">
-                                <span>⛽ Petrol</span>
-                                <span>👥 7 seats</span>
-                            </div>
-                            <div class="flex items-center justify-between">
-                                <div>
-                                    <span class="text-gray-600 text-sm">from</span>
-                                    <p class="text-2xl font-bold">$55.00</p>
-                                </div>
-                                <button
-                                    class="px-4 py-2 rounded-full bg-gray-900 text-white text-sm font-semibold hover:bg-gray-800 transition">Book
-                                    Now</button>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <!-- Card template end -->
-            </div>
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex justify-between items-center mb-12">
+          <div>
+            <h2 class="text-3xl md:text-4xl font-bold mb-2">
+              Recent Launched Cars
+            </h2>
+            <p class="text-gray-600">The world's leading car brands</p>
+          </div>
+          <div class="flex gap-2">
+            <button
+              class="p-2 border border-gray-200 rounded-full hover:bg-gray-50 transition"
+            >
+              <svg
+                class="w-5 h-5"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M15 19l-7-7 7-7"
+                ></path>
+              </svg>
+            </button>
+            <button
+              class="p-2 border border-gray-200 rounded-full hover:bg-gray-50 transition"
+            >
+              <svg
+                class="w-5 h-5"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M9 5l7 7-7 7"
+                ></path>
+              </svg>
+            </button>
+          </div>
         </div>
+        <!-- Cars Grid -->
+        <div class="grid md:grid-cols-3 gap-6">
+          <!-- Card template start -->
+          <div
+            class="bg-white rounded-3xl border border-gray-100 shadow-sm hover:shadow-md transition overflow-hidden"
+          >
+            <div class="relative bg-transparent">
+              <img
+                src="public/car2.png"
+                alt="Car"
+                class="w-full h-72 object-contain p-3"
+              />
+              <button
+                class="absolute top-3 right-3 bg-white/90 backdrop-blur rounded-full p-2 border border-gray-200 hover:bg-white transition"
+              >
+                <svg
+                  class="w-5 h-5 text-gray-600"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                >
+                  <path
+                    d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"
+                  />
+                </svg>
+              </button>
+            </div>
+            <div class="p-5">
+              <div class="mb-3">
+                <span
+                  class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-gray-100 text-gray-700 text-xs"
+                  >★ 4.96 <span class="text-gray-500">(572 reviews)</span></span
+                >
+              </div>
+              <h3 class="text-lg font-bold mb-1">
+                California Sunset/Twilight Boat Cruise
+              </h3>
+              <p class="text-gray-600 text-sm mb-4 flex items-center gap-2">
+                <span>📍</span> Manchester, England
+              </p>
+              <div class="border-t border-gray-100 pt-4 mt-2">
+                <div class="flex gap-6 text-sm text-gray-600 mb-3">
+                  <span>🚗 25,500 miles</span>
+                  <span>⚙️ Automatic</span>
+                </div>
+                <div class="flex gap-6 text-sm text-gray-600 mb-5">
+                  <span>⛽ Diesel</span>
+                  <span>👥 7 seats</span>
+                </div>
+                <div class="flex items-center justify-between">
+                  <div>
+                    <span class="text-gray-600 text-sm">from</span>
+                    <p class="text-2xl font-bold">$48.25</p>
+                  </div>
+                  <button
+                    class="px-4 py-2 rounded-full bg-gray-900 text-white text-sm font-semibold hover:bg-gray-800 transition"
+                  >
+                    Book Now
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="bg-white rounded-3xl border border-gray-100 shadow-sm hover:shadow-md transition overflow-hidden"
+          >
+            <div class="relative bg-transparent">
+              <img
+                src="public/car3.png"
+                alt="Car"
+                class="w-full h-72 object-contain p-3"
+              />
+              <button
+                class="absolute top-3 right-3 bg-white/90 backdrop-blur rounded-full p-2 border border-gray-200 hover:bg-white transition"
+              >
+                <svg
+                  class="w-5 h-5 text-gray-600"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                >
+                  <path
+                    d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"
+                  />
+                </svg>
+              </button>
+            </div>
+            <div class="p-5">
+              <div class="mb-3">
+                <span
+                  class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-gray-100 text-gray-700 text-xs"
+                  >★ 4.96 <span class="text-gray-500">(572 reviews)</span></span
+                >
+              </div>
+              <h3 class="text-lg font-bold mb-1">
+                NYC: Food Tastings and Culture Tour
+              </h3>
+              <p class="text-gray-600 text-sm mb-4 flex items-center gap-2">
+                <span>📍</span> Manchester, England
+              </p>
+              <div class="border-t border-gray-100 pt-4 mt-2">
+                <div class="flex gap-6 text-sm text-gray-600 mb-3">
+                  <span>🚗 25,100 miles</span>
+                  <span>⚙️ Automatic</span>
+                </div>
+                <div class="flex gap-6 text-sm text-gray-600 mb-5">
+                  <span>⛽ Diesel</span>
+                  <span>👥 7 seats</span>
+                </div>
+                <div class="flex items-center justify-between">
+                  <div>
+                    <span class="text-gray-600 text-sm">from</span>
+                    <p class="text-2xl font-bold">$17.32</p>
+                  </div>
+                  <button
+                    class="px-4 py-2 rounded-full bg-gray-900 text-white text-sm font-semibold hover:bg-gray-800 transition"
+                  >
+                    Book Now
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="bg-white rounded-3xl border border-gray-100 shadow-sm hover:shadow-md transition overflow-hidden"
+          >
+            <div class="relative bg-transparent">
+              <img
+                src="public/car4.png"
+                alt="Car"
+                class="w-full h-72 object-contain p-3"
+              />
+              <button
+                class="absolute top-3 right-3 bg-white/90 backdrop-blur rounded-full p-2 border border-gray-200 hover:bg-white transition"
+              >
+                <svg
+                  class="w-5 h-5 text-gray-600"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                >
+                  <path
+                    d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"
+                  />
+                </svg>
+              </button>
+            </div>
+            <div class="p-5">
+              <div class="mb-3">
+                <span
+                  class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-gray-100 text-gray-700 text-xs"
+                  >★ 4.96 <span class="text-gray-500">(572 reviews)</span></span
+                >
+              </div>
+              <h3 class="text-lg font-bold mb-1">
+                Grand Canyon Horseshoe Bend 2 days
+              </h3>
+              <p class="text-gray-600 text-sm mb-4 flex items-center gap-2">
+                <span>📍</span> Manchester, England
+              </p>
+              <div class="border-t border-gray-100 pt-4 mt-2">
+                <div class="flex gap-6 text-sm text-gray-600 mb-3">
+                  <span>🚗 25,100 miles</span>
+                  <span>⚙️ Automatic</span>
+                </div>
+                <div class="flex gap-6 text-sm text-gray-600 mb-5">
+                  <span>⛽ Diesel</span>
+                  <span>👥 7 seats</span>
+                </div>
+                <div class="flex items-center justify-between">
+                  <div>
+                    <span class="text-gray-600 text-sm">from</span>
+                    <p class="text-2xl font-bold">$15.63</p>
+                  </div>
+                  <button
+                    class="px-4 py-2 rounded-full bg-gray-900 text-white text-sm font-semibold hover:bg-gray-800 transition"
+                  >
+                    Book Now
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="bg-white rounded-3xl border border-gray-100 shadow-sm hover:shadow-md transition overflow-hidden"
+          >
+            <div class="relative bg-transparent">
+              <img
+                src="public/car5.png"
+                alt="Car"
+                class="w-full h-72 object-contain p-3"
+              />
+              <button
+                class="absolute top-3 right-3 bg-white/90 backdrop-blur rounded-full p-2 border border-gray-200 hover:bg-white transition"
+              >
+                <svg
+                  class="w-5 h-5 text-gray-600"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                >
+                  <path
+                    d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"
+                  />
+                </svg>
+              </button>
+            </div>
+            <div class="p-5">
+              <div class="mb-3">
+                <span
+                  class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-gray-100 text-gray-700 text-xs"
+                  >★ 4.96 <span class="text-gray-500">(572 reviews)</span></span
+                >
+              </div>
+              <h3 class="text-lg font-bold mb-1">Model S Performance</h3>
+              <p class="text-gray-600 text-sm mb-4 flex items-center gap-2">
+                <span>📍</span> Manchester, England
+              </p>
+              <div class="border-t border-gray-100 pt-4 mt-2">
+                <div class="flex gap-6 text-sm text-gray-600 mb-3">
+                  <span>🚗 12,300 miles</span>
+                  <span>⚙️ Automatic</span>
+                </div>
+                <div class="flex gap-6 text-sm text-gray-600 mb-5">
+                  <span>⛽ Electric</span>
+                  <span>👥 5 seats</span>
+                </div>
+                <div class="flex items-center justify-between">
+                  <div>
+                    <span class="text-gray-600 text-sm">from</span>
+                    <p class="text-2xl font-bold">$65.00</p>
+                  </div>
+                  <button
+                    class="px-4 py-2 rounded-full bg-gray-900 text-white text-sm font-semibold hover:bg-gray-800 transition"
+                  >
+                    Book Now
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="bg-white rounded-3xl border border-gray-100 shadow-sm hover:shadow-md transition overflow-hidden"
+          >
+            <div class="relative bg-transparent">
+              <img
+                src="public/car6.png"
+                alt="Car"
+                class="w-full h-72 object-contain p-3"
+              />
+              <button
+                class="absolute top-3 right-3 bg-white/90 backdrop-blur rounded-full p-2 border border-gray-200 hover:bg-white transition"
+              >
+                <svg
+                  class="w-5 h-5 text-gray-600"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                >
+                  <path
+                    d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"
+                  />
+                </svg>
+              </button>
+            </div>
+            <div class="p-5">
+              <div class="mb-3">
+                <span
+                  class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-gray-100 text-gray-700 text-xs"
+                  >★ 4.96 <span class="text-gray-500">(572 reviews)</span></span
+                >
+              </div>
+              <h3 class="text-lg font-bold mb-1">Audi Q7 Quattro</h3>
+              <p class="text-gray-600 text-sm mb-4 flex items-center gap-2">
+                <span>📍</span> Manchester, England
+              </p>
+              <div class="border-t border-gray-100 pt-4 mt-2">
+                <div class="flex gap-6 text-sm text-gray-600 mb-3">
+                  <span>🚗 8,900 miles</span>
+                  <span>⚙️ Automatic</span>
+                </div>
+                <div class="flex gap-6 text-sm text-gray-600 mb-5">
+                  <span>⛽ Diesel</span>
+                  <span>👥 7 seats</span>
+                </div>
+                <div class="flex items-center justify-between">
+                  <div>
+                    <span class="text-gray-600 text-sm">from</span>
+                    <p class="text-2xl font-bold">$72.00</p>
+                  </div>
+                  <button
+                    class="px-4 py-2 rounded-full bg-gray-900 text-white text-sm font-semibold hover:bg-gray-800 transition"
+                  >
+                    Book Now
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="bg-white rounded-3xl border border-gray-100 shadow-sm hover:shadow-md transition overflow-hidden"
+          >
+            <div class="relative bg-transparent">
+              <img
+                src="public/car7.png"
+                alt="Car"
+                class="w-full h-72 object-contain p-3"
+              />
+              <button
+                class="absolute top-3 right-3 bg-white/90 backdrop-blur rounded-full p-2 border border-gray-200 hover:bg-white transition"
+              >
+                <svg
+                  class="w-5 h-5 text-gray-600"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                >
+                  <path
+                    d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"
+                  />
+                </svg>
+              </button>
+            </div>
+            <div class="p-5">
+              <div class="mb-3">
+                <span
+                  class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-gray-100 text-gray-700 text-xs"
+                  >★ 4.96 <span class="text-gray-500">(572 reviews)</span></span
+                >
+              </div>
+              <h3 class="text-lg font-bold mb-1">Explorer Sport Utility</h3>
+              <p class="text-gray-600 text-sm mb-4 flex items-center gap-2">
+                <span>📍</span> Manchester, England
+              </p>
+              <div class="border-t border-gray-100 pt-4 mt-2">
+                <div class="flex gap-6 text-sm text-gray-600 mb-3">
+                  <span>🚗 10,500 miles</span>
+                  <span>⚙️ Automatic</span>
+                </div>
+                <div class="flex gap-6 text-sm text-gray-600 mb-5">
+                  <span>⛽ Petrol</span>
+                  <span>👥 7 seats</span>
+                </div>
+                <div class="flex items-center justify-between">
+                  <div>
+                    <span class="text-gray-600 text-sm">from</span>
+                    <p class="text-2xl font-bold">$55.00</p>
+                  </div>
+                  <button
+                    class="px-4 py-2 rounded-full bg-gray-900 text-white text-sm font-semibold hover:bg-gray-800 transition"
+                  >
+                    Book Now
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Card template end -->
+        </div>
+      </div>
     </section>
 
     <!-- Visual Mosaic Banner -->
     <section class="py-14 md:py-20 bg-black">
-        <div class="w-full pl-4 sm:pl-6 lg:pl-8">
-            <div class="grid grid-cols-3 gap-5 w-[700px] md:w-[780px]">
-                <!-- Left column -->
-                <div class="flex flex-col gap-5">
-                    <img src="public/Travel1.png" alt="Travel"
-                        class="rounded-[28px] h-40 md:h-48 object-cover shadow-xl">
-                    <img src="public/Travel4.png" alt="Travel"
-                        class="rounded-[28px] h-40 md:h-48 object-cover shadow-xl">
-                </div>
-                <!-- Middle column (top square + tall pill) -->
-                <div class="flex flex-col gap-5">
-                    <img src="public/Travel2.png" alt="Travel"
-                        class="rounded-[28px] h-40 md:h-48 object-cover shadow-xl">
-                    <img src="public/Travel5.png" alt="Travel"
-                        class="rounded-[28px] h-[18rem] md:h-[24rem] object-cover shadow-xl">
-                </div>
-                <!-- Right column -->
-                <div class="flex flex-col gap-5">
-                    <img src="public/Travel3.png" alt="Travel"
-                        class="rounded-[28px] h-40 md:h-48 object-cover shadow-xl">
-                    <img src="public/Travel6.png" alt="Travel"
-                        class="rounded-[28px] h-40 md:h-48 object-cover shadow-xl">
-                </div>
-            </div>
+      <div class="w-full pl-4 sm:pl-6 lg:pl-8">
+        <div class="grid grid-cols-3 gap-5 w-[700px] md:w-[780px]">
+          <!-- Left column -->
+          <div class="flex flex-col gap-5">
+            <img
+              src="public/Travel1.png"
+              alt="Travel"
+              class="rounded-[28px] h-40 md:h-48 object-cover shadow-xl"
+            />
+            <img
+              src="public/Travel4.png"
+              alt="Travel"
+              class="rounded-[28px] h-40 md:h-48 object-cover shadow-xl"
+            />
+          </div>
+          <!-- Middle column (top square + tall pill) -->
+          <div class="flex flex-col gap-5">
+            <img
+              src="public/Travel2.png"
+              alt="Travel"
+              class="rounded-[28px] h-40 md:h-48 object-cover shadow-xl"
+            />
+            <img
+              src="public/Travel5.png"
+              alt="Travel"
+              class="rounded-[28px] h-[18rem] md:h-[24rem] object-cover shadow-xl"
+            />
+          </div>
+          <!-- Right column -->
+          <div class="flex flex-col gap-5">
+            <img
+              src="public/Travel3.png"
+              alt="Travel"
+              class="rounded-[28px] h-40 md:h-48 object-cover shadow-xl"
+            />
+            <img
+              src="public/Travel6.png"
+              alt="Travel"
+              class="rounded-[28px] h-40 md:h-48 object-cover shadow-xl"
+            />
+          </div>
         </div>
+      </div>
     </section>
 
     <!-- How It Works -->
     <section class="py-16 md:py-24 bg-white">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid md:grid-cols-2 gap-12 items-start">
-                <!-- Left: Heading + Car -->
-                <div>
-                    <h2 class="text-3xl md:text-4xl font-bold mb-2">How It Work ?</h2>
-                    <p class="text-gray-600 mb-8">JUST 4 easy and quick steps</p>
-                    <div class="relative bg-transparent">
-                        <img src="public/car2.png" alt="SUV" class="w-full max-w-md md:max-w-lg object-contain">
-                    </div>
-                </div>
-
-                <!-- Right: Steps -->
-                <div>
-                    <div class="space-y-6 md:mt-10">
-                        <div class="flex gap-4">
-                            <div class="flex-shrink-0">
-                                <div
-                                    class="flex items-center justify-center h-10 w-10 rounded-full bg-white text-gray-900 font-semibold border border-gray-200 shadow-sm">
-                                    1</div>
-                            </div>
-                            <div>
-                                <h3 class="font-bold text-lg mb-1">Browse and Select</h3>
-                                <p class="text-gray-600">Easily find your perfect car. Filter by model, brand, and size
-                                    for a seamless selection process.</p>
-                            </div>
-                        </div>
-
-                        <div class="flex gap-4">
-                            <div class="flex-shrink-0">
-                                <div
-                                    class="flex items-center justify-center h-10 w-10 rounded-full bg-white text-gray-900 font-semibold border border-gray-200 shadow-sm">
-                                    2</div>
-                            </div>
-                            <div>
-                                <h3 class="font-bold text-lg mb-1">Booking and Reservation</h3>
-                                <p class="text-gray-600">Quickly reserve with flexible dates and locations. Real-time
-                                    availability updates ensure a smooth booking experience.</p>
-                            </div>
-                        </div>
-
-                        <div class="flex gap-4">
-                            <div class="flex-shrink-0">
-                                <div
-                                    class="flex items-center justify-center h-10 w-10 rounded-full bg-white text-gray-900 font-semibold border border-gray-200 shadow-sm">
-                                    3</div>
-                            </div>
-                            <div>
-                                <h3 class="font-bold text-lg mb-1">Payment and Confirmation</h3>
-                                <p class="text-gray-600">Secure payments, various methods accepted. Instant confirmation
-                                    for a hassle-free rental process.</p>
-                            </div>
-                        </div>
-
-                        <div class="flex gap-4">
-                            <div class="flex-shrink-0">
-                                <div
-                                    class="flex items-center justify-center h-10 w-10 rounded-full bg-white text-gray-900 font-semibold border border-gray-200 shadow-sm">
-                                    4</div>
-                            </div>
-                            <div>
-                                <h3 class="font-bold text-lg mb-1">Pickup and Return</h3>
-                                <p class="text-gray-600">Effortless pickup and return. Simple documentation, optional
-                                    services like delivery and excellent customer support.</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid md:grid-cols-2 gap-12 items-start">
+          <!-- Left: Heading + Car -->
+          <div>
+            <h2 class="text-3xl md:text-4xl font-bold mb-2">How It Work ?</h2>
+            <p class="text-gray-600 mb-8">JUST 4 easy and quick steps</p>
+            <div class="relative bg-transparent">
+              <img
+                src="public/car2.png"
+                alt="SUV"
+                class="w-full max-w-md md:max-w-lg object-contain"
+              />
             </div>
+          </div>
+
+          <!-- Right: Steps -->
+          <div>
+            <div class="space-y-6 md:mt-10">
+              <div class="flex gap-4">
+                <div class="flex-shrink-0">
+                  <div
+                    class="flex items-center justify-center h-10 w-10 rounded-full bg-white text-gray-900 font-semibold border border-gray-200 shadow-sm"
+                  >
+                    1
+                  </div>
+                </div>
+                <div>
+                  <h3 class="font-bold text-lg mb-1">Browse and Select</h3>
+                  <p class="text-gray-600">
+                    Easily find your perfect car. Filter by model, brand, and
+                    size for a seamless selection process.
+                  </p>
+                </div>
+              </div>
+
+              <div class="flex gap-4">
+                <div class="flex-shrink-0">
+                  <div
+                    class="flex items-center justify-center h-10 w-10 rounded-full bg-white text-gray-900 font-semibold border border-gray-200 shadow-sm"
+                  >
+                    2
+                  </div>
+                </div>
+                <div>
+                  <h3 class="font-bold text-lg mb-1">
+                    Booking and Reservation
+                  </h3>
+                  <p class="text-gray-600">
+                    Quickly reserve with flexible dates and locations. Real-time
+                    availability updates ensure a smooth booking experience.
+                  </p>
+                </div>
+              </div>
+
+              <div class="flex gap-4">
+                <div class="flex-shrink-0">
+                  <div
+                    class="flex items-center justify-center h-10 w-10 rounded-full bg-white text-gray-900 font-semibold border border-gray-200 shadow-sm"
+                  >
+                    3
+                  </div>
+                </div>
+                <div>
+                  <h3 class="font-bold text-lg mb-1">
+                    Payment and Confirmation
+                  </h3>
+                  <p class="text-gray-600">
+                    Secure payments, various methods accepted. Instant
+                    confirmation for a hassle-free rental process.
+                  </p>
+                </div>
+              </div>
+
+              <div class="flex gap-4">
+                <div class="flex-shrink-0">
+                  <div
+                    class="flex items-center justify-center h-10 w-10 rounded-full bg-white text-gray-900 font-semibold border border-gray-200 shadow-sm"
+                  >
+                    4
+                  </div>
+                </div>
+                <div>
+                  <h3 class="font-bold text-lg mb-1">Pickup and Return</h3>
+                  <p class="text-gray-600">
+                    Effortless pickup and return. Simple documentation, optional
+                    services like delivery and excellent customer support.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
+      </div>
     </section>
 
     <!-- Our Services -->
     <section class="py-16 md:py-24 bg-white">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex justify-between items-center mb-12">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex justify-between items-center mb-12">
+          <div>
+            <h2 class="text-3xl md:text-4xl font-bold mb-2">Our Services</h2>
+            <p class="text-gray-600">Just 4 easy and quick steps</p>
+          </div>
+          <button
+            class="bg-gray-900 text-white px-6 py-2 rounded-full font-semibold hover:bg-gray-800 transition flex items-center gap-2"
+          >
+            View More
+            <svg
+              class="w-5 h-5"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M9 5l7 7-7 7"
+              ></path>
+            </svg>
+          </button>
+        </div>
+
+        <div class="grid md:grid-cols-4 gap-6">
+          <!-- Card 1 -->
+          <div
+            class="group relative rounded-2xl border border-gray-200 bg-white p-2 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition"
+          >
+            <div class="relative">
+              <img
+                src="public/service1.png"
+                alt="Chauffeur Hailing"
+                class="w-full h-72 md:h-80 object-cover rounded-xl"
+              />
+              <div
+                class="absolute -bottom-4 left-4 right-4 bg-white rounded-xl shadow-sm border border-gray-200 p-3 flex items-center justify-between"
+              >
                 <div>
-                    <h2 class="text-3xl md:text-4xl font-bold mb-2">Our Services</h2>
-                    <p class="text-gray-600">Just 4 easy and quick steps</p>
+                  <h3 class="font-semibold">Chauffeur Hailing</h3>
+                  <p class="text-xs text-gray-500">17 services</p>
                 </div>
                 <button
-                    class="bg-gray-900 text-white px-6 py-2 rounded-full font-semibold hover:bg-gray-800 transition flex items-center gap-2">
-                    View More <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
-                    </svg>
+                  class="h-8 w-8 rounded-full border border-gray-200 grid place-items-center text-gray-700 hover:bg-gray-50"
+                >
+                  <svg
+                    class="w-4 h-4"
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M9 5l7 7-7 7"
+                    />
+                  </svg>
                 </button>
+              </div>
             </div>
+          </div>
 
-            <div class="grid md:grid-cols-4 gap-6">
-                <!-- Card 1 -->
-                <div class="group relative rounded-2xl border border-gray-200 bg-white p-2 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition">
-                    <div class="relative">
-                        <img src="public/service1.png" alt="Chauffeur Hailing" class="w-full h-72 md:h-80 object-cover rounded-xl">
-                        <div class="absolute -bottom-4 left-4 right-4 bg-white rounded-xl shadow-sm border border-gray-200 p-3 flex items-center justify-between">
-                            <div>
-                                <h3 class="font-semibold">Chauffeur Hailing</h3>
-                                <p class="text-xs text-gray-500">17 services</p>
-                            </div>
-                            <button class="h-8 w-8 rounded-full border border-gray-200 grid place-items-center text-gray-700 hover:bg-gray-50">
-                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
-                            </button>
-                        </div>
-                    </div>
+          <!-- Card 2 -->
+          <div
+            class="group relative rounded-2xl border border-gray-200 bg-white p-2 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition"
+          >
+            <div class="relative">
+              <img
+                src="public/service2.png"
+                alt="Airport Transfer"
+                class="w-full h-72 md:h-80 object-cover rounded-xl"
+              />
+              <div
+                class="absolute -bottom-4 left-4 right-4 bg-white rounded-xl shadow-sm border border-gray-200 p-3 flex items-center justify-between"
+              >
+                <div>
+                  <h3 class="font-semibold">Airport Transfer</h3>
+                  <p class="text-xs text-gray-500">17 services</p>
                 </div>
-
-                <!-- Card 2 -->
-                <div class="group relative rounded-2xl border border-gray-200 bg-white p-2 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition">
-                    <div class="relative">
-                        <img src="public/service2.png" alt="Airport Transfer" class="w-full h-72 md:h-80 object-cover rounded-xl">
-                        <div class="absolute -bottom-4 left-4 right-4 bg-white rounded-xl shadow-sm border border-gray-200 p-3 flex items-center justify-between">
-                            <div>
-                                <h3 class="font-semibold">Airport Transfer</h3>
-                                <p class="text-xs text-gray-500">17 services</p>
-                            </div>
-                            <button class="h-8 w-8 rounded-full border border-gray-200 grid place-items-center text-gray-700 hover:bg-gray-50">
-                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
-                            </button>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Card 3 -->
-                <div class="group relative rounded-2xl border border-gray-200 bg-white p-2 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition">
-                    <div class="relative">
-                        <img src="public/service3.png" alt="Corporate Fleet" class="w-full h-72 md:h-80 object-cover rounded-xl">
-                        <div class="absolute -bottom-4 left-4 right-4 bg-white rounded-xl shadow-sm border border-gray-200 p-3 flex items-center justify-between">
-                            <div>
-                                <h3 class="font-semibold">Corporate Fleet</h3>
-                                <p class="text-xs text-gray-500">17 services</p>
-                            </div>
-                            <button class="h-8 w-8 rounded-full border border-gray-200 grid place-items-center text-gray-700 hover:bg-gray-50">
-                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
-                            </button>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Card 4 -->
-                <div class="group relative rounded-2xl border border-gray-200 bg-white p-2 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition">
-                    <div class="relative">
-                        <img src="public/service4.png" alt="One-Way Rentals" class="w-full h-72 md:h-80 object-cover rounded-xl">
-                        <div class="absolute -bottom-4 left-4 right-4 bg-white rounded-xl shadow-sm border border-gray-200 p-3 flex items-center justify-between">
-                            <div>
-                                <h3 class="font-semibold">One-Way Rentals</h3>
-                                <p class="text-xs text-gray-500">17 services</p>
-                            </div>
-                            <button class="h-8 w-8 rounded-full border border-gray-200 grid place-items-center text-gray-700 hover:bg-gray-50">
-                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
-                            </button>
-                        </div>
-                    </div>
-                </div>
+                <button
+                  class="h-8 w-8 rounded-full border border-gray-200 grid place-items-center text-gray-700 hover:bg-gray-50"
+                >
+                  <svg
+                    class="w-4 h-4"
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M9 5l7 7-7 7"
+                    />
+                  </svg>
+                </button>
+              </div>
             </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div
+            class="group relative rounded-2xl border border-gray-200 bg-white p-2 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition"
+          >
+            <div class="relative">
+              <img
+                src="public/service3.png"
+                alt="Corporate Fleet"
+                class="w-full h-72 md:h-80 object-cover rounded-xl"
+              />
+              <div
+                class="absolute -bottom-4 left-4 right-4 bg-white rounded-xl shadow-sm border border-gray-200 p-3 flex items-center justify-between"
+              >
+                <div>
+                  <h3 class="font-semibold">Corporate Fleet</h3>
+                  <p class="text-xs text-gray-500">17 services</p>
+                </div>
+                <button
+                  class="h-8 w-8 rounded-full border border-gray-200 grid place-items-center text-gray-700 hover:bg-gray-50"
+                >
+                  <svg
+                    class="w-4 h-4"
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M9 5l7 7-7 7"
+                    />
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 4 -->
+          <div
+            class="group relative rounded-2xl border border-gray-200 bg-white p-2 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition"
+          >
+            <div class="relative">
+              <img
+                src="public/service4.png"
+                alt="One-Way Rentals"
+                class="w-full h-72 md:h-80 object-cover rounded-xl"
+              />
+              <div
+                class="absolute -bottom-4 left-4 right-4 bg-white rounded-xl shadow-sm border border-gray-200 p-3 flex items-center justify-between"
+              >
+                <div>
+                  <h3 class="font-semibold">One-Way Rentals</h3>
+                  <p class="text-xs text-gray-500">17 services</p>
+                </div>
+                <button
+                  class="h-8 w-8 rounded-full border border-gray-200 grid place-items-center text-gray-700 hover:bg-gray-50"
+                >
+                  <svg
+                    class="w-4 h-4"
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M9 5l7 7-7 7"
+                    />
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
         </div>
+      </div>
     </section>
 
     <!-- Testimonials -->
     <section class="py-16 md:py-24 bg-gray-50">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex items-center gap-3 mb-6">
-                <div class="flex -space-x-2">
-                    <img src="public/testi1.png" alt="User" class="w-10 h-10 rounded-full border-2 border-white">
-                    <img src="public/testi2.png" alt="User" class="w-10 h-10 rounded-full border-2 border-white">
-                </div>
-                <span class="px-3 py-1 rounded-full bg-white shadow text-sm font-medium">testimonials</span>
-            </div>
-
-            <h2 class="text-3xl md:text-4xl font-bold mb-10">Don't take our word for it</h2>
-
-            <div class="grid md:grid-cols-4 gap-6">
-                <!-- Card 1 -->
-                <div class="bg-white rounded-2xl p-6 border border-gray-200 shadow-sm">
-                    <h3 class="font-semibold mb-2">The best booking system</h3>
-                    <p class="text-gray-600 mb-4">I've been using the hotel booking system for several years now, and it's become an integral part of my travel planning. The interface is user-friendly, and I appreciate the detailed information and real-time availability of hotels.</p>
-                    <div class="flex items-center justify-between mt-4">
-                        <div class="flex items-center gap-3">
-                            <img src="public/testi1.png" alt="User" class="w-10 h-10 rounded-full">
-                            <div>
-                                <p class="font-semibold">Sara Mohamed</p>
-                                <p class="text-xs text-gray-500">Jakatar</p>
-                            </div>
-                        </div>
-                        <div class="flex gap-1 text-yellow-400 text-sm">★ ★ ★ ★ ★</div>
-                    </div>
-                </div>
-
-                <!-- Card 2 -->
-                <div class="bg-white rounded-2xl p-6 border border-gray-200 shadow-sm">
-                    <h3 class="font-semibold mb-2">The best booking system</h3>
-                    <p class="text-gray-600 mb-4">I've been using the hotel booking system for several years now, and it's become my go-to platform for trips. The interface is user-friendly with excellent detail and availability.</p>
-                    <div class="flex items-center justify-between mt-4">
-                        <div class="flex items-center gap-3">
-                            <img src="public/testi2.png" alt="User" class="w-10 h-10 rounded-full">
-                            <div>
-                                <p class="font-semibold">Atend John</p>
-                                <p class="text-xs text-gray-500">California</p>
-                            </div>
-                        </div>
-                        <div class="flex gap-1 text-yellow-400 text-sm">★ ★ ★ ★ ★</div>
-                    </div>
-                </div>
-
-                <!-- Card 3 -->
-                <div class="bg-white rounded-2xl p-6 border border-gray-200 shadow-sm">
-                    <h3 class="font-semibold mb-2">The best booking system</h3>
-                    <p class="text-gray-600 mb-4">I've been using the hotel booking system for several years now, and it's become an integral part of my travel planning. The interface is user-friendly and detailed.</p>
-                    <div class="flex items-center justify-between mt-4">
-                        <div class="flex items-center gap-3">
-                            <img src="public/testi1.png" alt="User" class="w-10 h-10 rounded-full">
-                            <div>
-                                <p class="font-semibold">Sara Mohamed</p>
-                                <p class="text-xs text-gray-500">Jakatar</p>
-                            </div>
-                        </div>
-                        <div class="flex gap-1 text-yellow-400 text-sm">★ ★ ★ ★ ★</div>
-                    </div>
-                </div>
-
-                <!-- Card 4 -->
-                <div class="bg-white rounded-2xl p-6 border border-gray-200 shadow-sm">
-                    <h3 class="font-semibold mb-2">The best booking system</h3>
-                    <p class="text-gray-600 mb-4">I've been using the hotel booking system for years; it's my reliable companion for planning trips. Clean design and real‑time availability are amazing.</p>
-                    <div class="flex items-center justify-between mt-4">
-                        <div class="flex items-center gap-3">
-                            <img src="public/testi2.png" alt="User" class="w-10 h-10 rounded-full">
-                            <div>
-                                <p class="font-semibold">John Doe</p>
-                                <p class="text-xs text-gray-500">Traveler</p>
-                            </div>
-                        </div>
-                        <div class="flex gap-1 text-yellow-400 text-sm">★ ★ ★ ★ ★</div>
-                    </div>
-                </div>
-            </div>
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex items-center gap-3 mb-6">
+          <div class="flex -space-x-2">
+            <img
+              src="public/testi1.png"
+              alt="User"
+              class="w-10 h-10 rounded-full border-2 border-white"
+            />
+            <img
+              src="public/testi2.png"
+              alt="User"
+              class="w-10 h-10 rounded-full border-2 border-white"
+            />
+          </div>
+          <span
+            class="px-3 py-1 rounded-full bg-white shadow text-sm font-medium"
+            >testimonials</span
+          >
         </div>
+
+        <h2 class="text-3xl md:text-4xl font-bold mb-10">
+          Don't take our word for it
+        </h2>
+
+        <div class="grid md:grid-cols-4 gap-6">
+          <!-- Card 1 -->
+          <div
+            class="bg-white rounded-2xl p-6 border border-gray-200 shadow-sm"
+          >
+            <h3 class="font-semibold mb-2">The best booking system</h3>
+            <p class="text-gray-600 mb-4">
+              I've been using the hotel booking system for several years now,
+              and it's become an integral part of my travel planning. The
+              interface is user-friendly, and I appreciate the detailed
+              information and real-time availability of hotels.
+            </p>
+            <div class="flex items-center justify-between mt-4">
+              <div class="flex items-center gap-3">
+                <img
+                  src="public/testi1.png"
+                  alt="User"
+                  class="w-10 h-10 rounded-full"
+                />
+                <div>
+                  <p class="font-semibold">Sara Mohamed</p>
+                  <p class="text-xs text-gray-500">Jakatar</p>
+                </div>
+              </div>
+              <div class="flex gap-1 text-yellow-400 text-sm">★ ★ ★ ★ ★</div>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div
+            class="bg-white rounded-2xl p-6 border border-gray-200 shadow-sm"
+          >
+            <h3 class="font-semibold mb-2">The best booking system</h3>
+            <p class="text-gray-600 mb-4">
+              I've been using the hotel booking system for several years now,
+              and it's become my go-to platform for trips. The interface is
+              user-friendly with excellent detail and availability.
+            </p>
+            <div class="flex items-center justify-between mt-4">
+              <div class="flex items-center gap-3">
+                <img
+                  src="public/testi2.png"
+                  alt="User"
+                  class="w-10 h-10 rounded-full"
+                />
+                <div>
+                  <p class="font-semibold">Atend John</p>
+                  <p class="text-xs text-gray-500">California</p>
+                </div>
+              </div>
+              <div class="flex gap-1 text-yellow-400 text-sm">★ ★ ★ ★ ★</div>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div
+            class="bg-white rounded-2xl p-6 border border-gray-200 shadow-sm"
+          >
+            <h3 class="font-semibold mb-2">The best booking system</h3>
+            <p class="text-gray-600 mb-4">
+              I've been using the hotel booking system for several years now,
+              and it's become an integral part of my travel planning. The
+              interface is user-friendly and detailed.
+            </p>
+            <div class="flex items-center justify-between mt-4">
+              <div class="flex items-center gap-3">
+                <img
+                  src="public/testi1.png"
+                  alt="User"
+                  class="w-10 h-10 rounded-full"
+                />
+                <div>
+                  <p class="font-semibold">Sara Mohamed</p>
+                  <p class="text-xs text-gray-500">Jakatar</p>
+                </div>
+              </div>
+              <div class="flex gap-1 text-yellow-400 text-sm">★ ★ ★ ★ ★</div>
+            </div>
+          </div>
+
+          <!-- Card 4 -->
+          <div
+            class="bg-white rounded-2xl p-6 border border-gray-200 shadow-sm"
+          >
+            <h3 class="font-semibold mb-2">The best booking system</h3>
+            <p class="text-gray-600 mb-4">
+              I've been using the hotel booking system for years; it's my
+              reliable companion for planning trips. Clean design and real‑time
+              availability are amazing.
+            </p>
+            <div class="flex items-center justify-between mt-4">
+              <div class="flex items-center gap-3">
+                <img
+                  src="public/testi2.png"
+                  alt="User"
+                  class="w-10 h-10 rounded-full"
+                />
+                <div>
+                  <p class="font-semibold">John Doe</p>
+                  <p class="text-xs text-gray-500">Traveler</p>
+                </div>
+              </div>
+              <div class="flex gap-1 text-yellow-400 text-sm">★ ★ ★ ★ ★</div>
+            </div>
+          </div>
+        </div>
+      </div>
     </section>
 
     <!-- Stats Section -->
-    <section class="text-white py-10 md:py-12 rounded-3xl mx-4 md:mx-0 my-16 bg-black" style="background-image:url('public/stats.png'); background-repeat:no-repeat; background-position:right center; background-size:contain;">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid md:grid-cols-4 gap-6 md:gap-8 text-left md:text-center">
-                <div class="pr-6 md:pr-8">
-                    <p class="text-4xl md:text-5xl font-extrabold mb-1">168k</p>
-                    <p class="text-gray-300">Happy Clients</p>
-                </div>
-                <div class="md:border-l md:border-white/15 md:pl-8 pr-6">
-                    <p class="text-4xl md:text-5xl font-extrabold mb-1">+45k</p>
-                    <p class="text-gray-300">Destinations</p>
-                </div>
-                <div class="md:border-l md:border-white/15 md:pl-8 pr-6">
-                    <p class="text-4xl md:text-5xl font-extrabold mb-1">+49</p>
-                    <p class="text-gray-300">Global Branch</p>
-                </div>
-                <div class="md:border-l md:border-white/15 md:pl-8">
-                    <p class="text-4xl md:text-5xl font-extrabold mb-1">+26k</p>
-                    <p class="text-gray-300">Campaigns</p>
-                </div>
-            </div>
+    <section
+      class="text-white py-10 md:py-12 rounded-3xl mx-4 md:mx-0 my-16 bg-black"
+      style="
+        background-image: url(&quot;public/stats.png&quot;);
+        background-repeat: no-repeat;
+        background-position: right center;
+        background-size: contain;
+      "
+    >
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div
+          class="grid md:grid-cols-4 gap-6 md:gap-8 text-left md:text-center"
+        >
+          <div class="pr-6 md:pr-8">
+            <p class="text-4xl md:text-5xl font-extrabold mb-1">168k</p>
+            <p class="text-gray-300">Happy Clients</p>
+          </div>
+          <div class="md:border-l md:border-white/15 md:pl-8 pr-6">
+            <p class="text-4xl md:text-5xl font-extrabold mb-1">+45k</p>
+            <p class="text-gray-300">Destinations</p>
+          </div>
+          <div class="md:border-l md:border-white/15 md:pl-8 pr-6">
+            <p class="text-4xl md:text-5xl font-extrabold mb-1">+49</p>
+            <p class="text-gray-300">Global Branch</p>
+          </div>
+          <div class="md:border-l md:border-white/15 md:pl-8">
+            <p class="text-4xl md:text-5xl font-extrabold mb-1">+26k</p>
+            <p class="text-gray-300">Campaigns</p>
+          </div>
         </div>
+      </div>
     </section>
 
     <!-- FAQ Section -->
     <section class="py-16 md:py-24 bg-white">
-        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-            <h2 class="text-3xl md:text-4xl font-bold text-center mb-2">Frequently Asked Questions</h2>
-            <p class="text-gray-600 text-center mb-12">You need to come at least once in your life</p>
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="text-3xl md:text-4xl font-bold text-center mb-2">
+          Frequently Asked Questions
+        </h2>
+        <p class="text-gray-600 text-center mb-12">
+          You need to come at least once in your life
+        </p>
 
-            <div class="space-y-4">
-                <div class="accordion-item border border-gray-200 rounded-lg overflow-hidden">
-                    <button class="accordion-header w-full px-6 py-4 text-left font-semibold text-gray-900 bg-gray-50 hover:bg-gray-100 transition flex items-center gap-6 active">
-                        <span class="text-2xl font-extrabold text-gray-900 w-10">01</span>
-                        <span class="flex-1">How do I make a reservation on your website</span>
-                        <svg class="w-5 h-5 text-gray-700" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4" />
-                        </svg>
-                    </button>
-                    <div class="accordion-content px-6 py-4 bg-gray-50 text-gray-600">
-                        <p>Provide a step-by-step guide on how users can browse and book travel services on your
-                            platform. Include information on selecting for destinations, selecting dates, choosing
-                            accommodation, and completing the booking process. Mention any special features or tools
-                            that can help users find the best deals.</p>
-                    </div>
-                </div>
-
-                <div class="accordion-item border border-gray-200 rounded-lg overflow-hidden">
-                    <button class="accordion-header w-full px-6 py-4 text-left font-semibold text-gray-900 bg-gray-50 hover:bg-gray-100 transition flex items-center gap-6">
-                        <span class="text-2xl font-extrabold text-gray-900 w-10">02</span>
-                        <span class="flex-1">What documents do I need for my trip, and how do I obtain them?</span>
-                        <svg class="w-5 h-5 text-gray-700" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4" />
-                        </svg>
-                    </button>
-                    <div class="accordion-content hidden px-6 py-4 bg-white text-gray-600">
-                        <p>Information about required travel documents and how to obtain them.</p>
-                    </div>
-                </div>
-
-                <div class="accordion-item border border-gray-200 rounded-lg overflow-hidden">
-                    <button class="accordion-header w-full px-6 py-4 text-left font-semibold text-gray-900 bg-gray-50 hover:bg-gray-100 transition flex items-center gap-6">
-                        <span class="text-2xl font-extrabold text-gray-900 w-10">03</span>
-                        <span class="flex-1">In the event that I need to modify or cancel my reservation, what are the policies in place?</span>
-                        <svg class="w-5 h-5 text-gray-700" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4" />
-                        </svg>
-                    </button>
-                    <div class="accordion-content hidden px-6 py-4 bg-white text-gray-600">
-                        <p>Details about modification and cancellation policies.</p>
-                    </div>
-                </div>
-
-                <div class="accordion-item border border-gray-200 rounded-lg overflow-hidden">
-                    <button class="accordion-header w-full px-6 py-4 text-left font-semibold text-gray-900 bg-gray-50 hover:bg-gray-100 transition flex items-center gap-6">
-                        <span class="text-2xl font-extrabold text-gray-900 w-10">04</span>
-                        <span class="flex-1">Can you specify the types of credit/debit cards, digital wallets, or other online payment methods accepted?</span>
-                        <svg class="w-5 h-5 text-gray-700" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4" />
-                        </svg>
-                    </button>
-                    <div class="accordion-content hidden px-6 py-4 bg-white text-gray-600">
-                        <p>Information about accepted payment methods.</p>
-                    </div>
-                </div>
-
-                <div class="accordion-item border border-gray-200 rounded-lg overflow-hidden">
-                    <button class="accordion-header w-full px-6 py-4 text-left font-semibold text-gray-900 bg-gray-50 hover:bg-gray-100 transition flex items-center gap-6">
-                        <span class="text-2xl font-extrabold text-gray-900 w-10">05</span>
-                        <span class="flex-1">What are the working hours, and what can I expect in terms of response times?</span>
-                        <svg class="w-5 h-5 text-gray-700" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4" />
-                        </svg>
-                    </button>
-                    <div class="accordion-content hidden px-6 py-4 bg-white text-gray-600">
-                        <p>Details about working hours and response times.</p>
-                    </div>
-                </div>
+        <div class="space-y-4">
+          <div
+            class="accordion-item border border-gray-200 rounded-lg overflow-hidden"
+          >
+            <button
+              class="accordion-header w-full px-6 py-4 text-left font-semibold text-gray-900 bg-gray-50 hover:bg-gray-100 transition flex items-center gap-6 active"
+            >
+              <span class="text-2xl font-extrabold text-gray-900 w-10">01</span>
+              <span class="flex-1"
+                >How do I make a reservation on your website</span
+              >
+              <svg
+                class="w-5 h-5 text-gray-700"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M12 4v16m8-8H4"
+                />
+              </svg>
+            </button>
+            <div class="accordion-content px-6 py-4 bg-gray-50 text-gray-600">
+              <p>
+                Provide a step-by-step guide on how users can browse and book
+                travel services on your platform. Include information on
+                selecting for destinations, selecting dates, choosing
+                accommodation, and completing the booking process. Mention any
+                special features or tools that can help users find the best
+                deals.
+              </p>
             </div>
+          </div>
 
-            <div class="flex gap-4 justify-center mt-12">
-                <button
-                    class="bg-gray-900 text-white px-6 py-2 rounded-full font-semibold hover:bg-gray-800 transition flex items-center gap-2">
-                    Our Support Center <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
-                    </svg>
-                </button>
-                <button
-                    class="border-2 border-gray-900 text-gray-900 px-6 py-2 rounded-full font-semibold hover:bg-gray-50 transition flex items-center gap-2">
-                    Contact Us <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
-                    </svg>
-                </button>
+          <div
+            class="accordion-item border border-gray-200 rounded-lg overflow-hidden"
+          >
+            <button
+              class="accordion-header w-full px-6 py-4 text-left font-semibold text-gray-900 bg-gray-50 hover:bg-gray-100 transition flex items-center gap-6"
+            >
+              <span class="text-2xl font-extrabold text-gray-900 w-10">02</span>
+              <span class="flex-1"
+                >What documents do I need for my trip, and how do I obtain
+                them?</span
+              >
+              <svg
+                class="w-5 h-5 text-gray-700"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M12 4v16m8-8H4"
+                />
+              </svg>
+            </button>
+            <div
+              class="accordion-content hidden px-6 py-4 bg-white text-gray-600"
+            >
+              <p>
+                Information about required travel documents and how to obtain
+                them.
+              </p>
             </div>
+          </div>
+
+          <div
+            class="accordion-item border border-gray-200 rounded-lg overflow-hidden"
+          >
+            <button
+              class="accordion-header w-full px-6 py-4 text-left font-semibold text-gray-900 bg-gray-50 hover:bg-gray-100 transition flex items-center gap-6"
+            >
+              <span class="text-2xl font-extrabold text-gray-900 w-10">03</span>
+              <span class="flex-1"
+                >In the event that I need to modify or cancel my reservation,
+                what are the policies in place?</span
+              >
+              <svg
+                class="w-5 h-5 text-gray-700"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M12 4v16m8-8H4"
+                />
+              </svg>
+            </button>
+            <div
+              class="accordion-content hidden px-6 py-4 bg-white text-gray-600"
+            >
+              <p>Details about modification and cancellation policies.</p>
+            </div>
+          </div>
+
+          <div
+            class="accordion-item border border-gray-200 rounded-lg overflow-hidden"
+          >
+            <button
+              class="accordion-header w-full px-6 py-4 text-left font-semibold text-gray-900 bg-gray-50 hover:bg-gray-100 transition flex items-center gap-6"
+            >
+              <span class="text-2xl font-extrabold text-gray-900 w-10">04</span>
+              <span class="flex-1"
+                >Can you specify the types of credit/debit cards, digital
+                wallets, or other online payment methods accepted?</span
+              >
+              <svg
+                class="w-5 h-5 text-gray-700"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M12 4v16m8-8H4"
+                />
+              </svg>
+            </button>
+            <div
+              class="accordion-content hidden px-6 py-4 bg-white text-gray-600"
+            >
+              <p>Information about accepted payment methods.</p>
+            </div>
+          </div>
+
+          <div
+            class="accordion-item border border-gray-200 rounded-lg overflow-hidden"
+          >
+            <button
+              class="accordion-header w-full px-6 py-4 text-left font-semibold text-gray-900 bg-gray-50 hover:bg-gray-100 transition flex items-center gap-6"
+            >
+              <span class="text-2xl font-extrabold text-gray-900 w-10">05</span>
+              <span class="flex-1"
+                >What are the working hours, and what can I expect in terms of
+                response times?</span
+              >
+              <svg
+                class="w-5 h-5 text-gray-700"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M12 4v16m8-8H4"
+                />
+              </svg>
+            </button>
+            <div
+              class="accordion-content hidden px-6 py-4 bg-white text-gray-600"
+            >
+              <p>Details about working hours and response times.</p>
+            </div>
+          </div>
         </div>
+
+        <div class="flex gap-4 justify-center mt-12">
+          <button
+            class="bg-gray-900 text-white px-6 py-2 rounded-full font-semibold hover:bg-gray-800 transition flex items-center gap-2"
+          >
+            Our Support Center
+            <svg
+              class="w-5 h-5"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M9 5l7 7-7 7"
+              ></path>
+            </svg>
+          </button>
+          <button
+            class="border-2 border-gray-900 text-gray-900 px-6 py-2 rounded-full font-semibold hover:bg-gray-50 transition flex items-center gap-2"
+          >
+            Contact Us
+            <svg
+              class="w-5 h-5"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M9 5l7 7-7 7"
+              ></path>
+            </svg>
+          </button>
+        </div>
+      </div>
     </section>
 
     <!-- CTA Section -->
     <section class="py-16 md:py-24 bg-white">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="rounded-xl bg-gray-100 p-6 md:p-10 relative overflow-hidden max-w-5xl mx-auto">
-                <div class="grid md:grid-cols-2 gap-8 items-center relative z-10">
-                    <div>
-                        <p class="text-sm text-gray-600 mb-2">Install APP & Get discount code</p>
-                        <h2 class="text-3xl md:text-4xl font-bold mb-4">Discover Seamless Travel with Travila</h2>
-                        <p class="text-gray-600 mb-6">Embark on a journey like never before with Travila – your ultimate travel companion.</p>
-                        <div class="flex gap-3">
-                            <img src="public/googleplay.png" alt="Get it on Google Play" class="h-10 w-auto">
-                            <img src="public/appstore.png" alt="Download on the App Store" class="h-10 w-auto">
-                        </div>
-                    </div>
-                    <div class="relative h-72 md:h-96">
-                        <!-- Background shape -->
-                        <img src="public/cat1.png" alt="bg" class="absolute bottom-0 right-0 w-[78%] md:w-[82%] opacity-90 select-none pointer-events-none">
-                        <!-- Laptop -->
-                        <img src="public/cat3.png" alt="laptop" class="absolute right-6 md:right-10 top-14 md:top-12 w-[72%] md:w-[75%] rotate-2 drop-shadow-xl select-none pointer-events-none">
-                        <!-- Phone -->
-                        <img src="public/cat2.png" alt="phone" class="absolute left-10 md:left-16 top-0 md:-top-1 w-[26%] md:w-[28%] -rotate-10 drop-shadow-xl select-none pointer-events-none">
-                        <!-- Arrows -->
-                        <img src="public/cat4.png" alt="arrows" class="absolute bottom-4 right-16 w-28 md:w-36 opacity-90 select-none pointer-events-none">
-                    </div>
-                </div>
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div
+          class="rounded-xl bg-gray-100 p-6 md:p-10 relative overflow-hidden max-w-5xl mx-auto"
+        >
+          <div class="grid md:grid-cols-2 gap-8 items-center relative z-10">
+            <div>
+              <p class="text-sm text-gray-600 mb-2">
+                Install APP & Get discount code
+              </p>
+              <h2 class="text-3xl md:text-4xl font-bold mb-4">
+                Discover Seamless Travel with Travila
+              </h2>
+              <p class="text-gray-600 mb-6">
+                Embark on a journey like never before with Travila – your
+                ultimate travel companion.
+              </p>
+              <div class="flex gap-3">
+                <img
+                  src="public/googleplay.png"
+                  alt="Get it on Google Play"
+                  class="h-10 w-auto"
+                />
+                <img
+                  src="public/appstore.png"
+                  alt="Download on the App Store"
+                  class="h-10 w-auto"
+                />
+              </div>
             </div>
+            <div class="relative h-72 md:h-96">
+              <!-- Background shape -->
+              <img
+                src="public/cat1.png"
+                alt="bg"
+                class="absolute bottom-0 right-0 w-[78%] md:w-[82%] opacity-90 select-none pointer-events-none"
+              />
+              <!-- Laptop -->
+              <img
+                src="public/cat3.png"
+                alt="laptop"
+                class="absolute right-6 md:right-10 top-14 md:top-12 w-[72%] md:w-[75%] rotate-2 drop-shadow-xl select-none pointer-events-none"
+              />
+              <!-- Phone -->
+              <img
+                src="public/cat2.png"
+                alt="phone"
+                class="absolute left-10 md:left-16 top-0 md:-top-1 w-[26%] md:w-[28%] -rotate-10 drop-shadow-xl select-none pointer-events-none"
+              />
+              <!-- Arrows -->
+              <img
+                src="public/cat4.png"
+                alt="arrows"
+                class="absolute bottom-4 right-16 w-28 md:w-36 opacity-90 select-none pointer-events-none"
+              />
+            </div>
+          </div>
         </div>
+      </div>
     </section>
 
     <!-- Footer -->
     <footer class="bg-black text-white py-14">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid md:grid-cols-12 gap-8 md:gap-10 mb-10">
-                <!-- Brand and help -->
-                <div class="md:col-span-3">
-                    <div class="flex items-center gap-2 mb-5">
-                        <div class="w-8 h-8 bg-yellow-400 rounded-full flex items-center justify-center font-bold text-gray-900">T</div>
-                        <h3 class="font-bold text-lg">Travila</h3>
-                    </div>
-                    <p class="text-gray-400 text-sm mb-6">Dive into local recommendations for a truly authentic experience.</p>
-                    <div class="flex items-start gap-3">
-                        <div class="mt-1 text-gray-300">●</div>
-                        <div>
-                            <p class="text-gray-400 text-sm">Need help? Call us</p>
-                            <p class="text-yellow-400 font-bold text-lg">1-800-222-8888</p>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Company -->
-                <div class="md:col-span-2">
-                    <h3 class="font-semibold mb-4">Company</h3>
-                    <ul class="space-y-2 text-gray-400 text-sm">
-                        <li><a href="#" class="hover:text-white transition">About Us</a></li>
-                        <li><a href="#" class="hover:text-white transition">Community Blog</a></li>
-                        <li><a href="#" class="hover:text-white transition">Jobs & Careers</a></li>
-                        <li><a href="#" class="hover:text-white transition">Contact Us</a></li>
-                        <li><a href="#" class="hover:text-white transition">Our Awards</a></li>
-                    </ul>
-                </div>
-
-                <!-- Services -->
-                <div class="md:col-span-2">
-                    <h3 class="font-semibold mb-4">Services</h3>
-                    <ul class="space-y-2 text-gray-400 text-sm">
-                        <li><a href="#" class="hover:text-white transition">Tour Guide</a></li>
-                        <li><a href="#" class="hover:text-white transition">Tour Booking</a></li>
-                        <li><a href="#" class="hover:text-white transition">Hotel Booking</a></li>
-                        <li><a href="#" class="hover:text-white transition">Ticket Booking</a></li>
-                        <li><a href="#" class="hover:text-white transition">Rental Services</a></li>
-                    </ul>
-                </div>
-
-                <!-- Legal -->
-                <div class="md:col-span-2">
-                    <h3 class="font-semibold mb-4">Legal</h3>
-                    <ul class="space-y-2 text-gray-400 text-sm">
-                        <li><a href="#" class="hover:text-white transition">Terms of Service</a></li>
-                        <li><a href="#" class="hover:text-white transition">Privacy Policy</a></li>
-                        <li><a href="#" class="hover:text-white transition">Cookies Policy</a></li>
-                        <li><a href="#" class="hover:text-white transition">Data Processing</a></li>
-                        <li><a href="#" class="hover:text-white transition">Data Policy</a></li>
-                    </ul>
-                </div>
-
-                <!-- Newsletter -->
-                <div class="md:col-span-3">
-                    <h3 class="font-semibold mb-4">Newsletter</h3>
-                    <div class="flex flex-col gap-3">
-                        <div class="w-full">
-                            <div class="flex items-center gap-2 rounded-full border border-white/20 px-4 py-2 text-gray-300 w-full">
-                                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M2.25 6.75A2.25 2.25 0 014.5 4.5h15a2.25 2.25 0 012.25 2.25v10.5A2.25 2.25 0 0119.5 19.5h-15A2.25 2.25 0 012.25 17.25V6.75zM4.5 7.5l7.5 5.25L19.5 7.5"/></svg>
-                                <input type="email" placeholder="Enter your email" class="bg-transparent outline-none placeholder:text-gray-500 flex-1 text-sm">
-                            </div>
-                        </div>
-                        <button class="bg-yellow-400 text-gray-900 font-semibold rounded-full px-4 py-2 hover:bg-yellow-300 transition w-auto self-start">Subscribe</button>
-                    </div>
-                </div>
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid md:grid-cols-12 gap-8 md:gap-10 mb-10">
+          <!-- Brand and help -->
+          <div class="md:col-span-3">
+            <div class="flex items-center gap-2 mb-5">
+              <div
+                class="w-8 h-8 bg-yellow-400 rounded-full flex items-center justify-center font-bold text-gray-900"
+              >
+                T
+              </div>
+              <h3 class="font-bold text-lg">Travila</h3>
             </div>
-
-            <div class="border-t border-white/10 pt-6 text-gray-400 text-sm flex items-center justify-between">
-                <p>©2025 Travila Inc. All rights reserved.</p>
-                <p class="hidden md:block">Follow us</p>
+            <p class="text-gray-400 text-sm mb-6">
+              Dive into local recommendations for a truly authentic experience.
+            </p>
+            <div class="flex items-start gap-3">
+              <div class="mt-1 text-gray-300">●</div>
+              <div>
+                <p class="text-gray-400 text-sm">Need help? Call us</p>
+                <p class="text-yellow-400 font-bold text-lg">1-800-222-8888</p>
+              </div>
             </div>
+          </div>
+
+          <!-- Company -->
+          <div class="md:col-span-2">
+            <h3 class="font-semibold mb-4">Company</h3>
+            <ul class="space-y-2 text-gray-400 text-sm">
+              <li>
+                <a href="#" class="hover:text-white transition">About Us</a>
+              </li>
+              <li>
+                <a href="#" class="hover:text-white transition"
+                  >Community Blog</a
+                >
+              </li>
+              <li>
+                <a href="#" class="hover:text-white transition"
+                  >Jobs & Careers</a
+                >
+              </li>
+              <li>
+                <a href="#" class="hover:text-white transition">Contact Us</a>
+              </li>
+              <li>
+                <a href="#" class="hover:text-white transition">Our Awards</a>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Services -->
+          <div class="md:col-span-2">
+            <h3 class="font-semibold mb-4">Services</h3>
+            <ul class="space-y-2 text-gray-400 text-sm">
+              <li>
+                <a href="#" class="hover:text-white transition">Tour Guide</a>
+              </li>
+              <li>
+                <a href="#" class="hover:text-white transition">Tour Booking</a>
+              </li>
+              <li>
+                <a href="#" class="hover:text-white transition"
+                  >Hotel Booking</a
+                >
+              </li>
+              <li>
+                <a href="#" class="hover:text-white transition"
+                  >Ticket Booking</a
+                >
+              </li>
+              <li>
+                <a href="#" class="hover:text-white transition"
+                  >Rental Services</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <!-- Legal -->
+          <div class="md:col-span-2">
+            <h3 class="font-semibold mb-4">Legal</h3>
+            <ul class="space-y-2 text-gray-400 text-sm">
+              <li>
+                <a href="#" class="hover:text-white transition"
+                  >Terms of Service</a
+                >
+              </li>
+              <li>
+                <a href="#" class="hover:text-white transition"
+                  >Privacy Policy</a
+                >
+              </li>
+              <li>
+                <a href="#" class="hover:text-white transition"
+                  >Cookies Policy</a
+                >
+              </li>
+              <li>
+                <a href="#" class="hover:text-white transition"
+                  >Data Processing</a
+                >
+              </li>
+              <li>
+                <a href="#" class="hover:text-white transition">Data Policy</a>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Newsletter -->
+          <div class="md:col-span-3">
+            <h3 class="font-semibold mb-4">Newsletter</h3>
+            <div class="flex flex-col gap-3">
+              <div class="w-full">
+                <div
+                  class="flex items-center gap-2 rounded-full border border-white/20 px-4 py-2 text-gray-300 w-full"
+                >
+                  <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor">
+                    <path
+                      d="M2.25 6.75A2.25 2.25 0 014.5 4.5h15a2.25 2.25 0 012.25 2.25v10.5A2.25 2.25 0 0119.5 19.5h-15A2.25 2.25 0 012.25 17.25V6.75zM4.5 7.5l7.5 5.25L19.5 7.5"
+                    />
+                  </svg>
+                  <input
+                    type="email"
+                    placeholder="Enter your email"
+                    class="bg-transparent outline-none placeholder:text-gray-500 flex-1 text-sm"
+                  />
+                </div>
+              </div>
+              <button
+                class="bg-yellow-400 text-gray-900 font-semibold rounded-full px-4 py-2 hover:bg-yellow-300 transition w-auto self-start"
+              >
+                Subscribe
+              </button>
+            </div>
+          </div>
         </div>
+
+        <div
+          class="border-t border-white/10 pt-6 text-gray-400 text-sm flex items-center justify-between"
+        >
+          <p>©2025 Travila Inc. All rights reserved.</p>
+          <p class="hidden md:block">Follow us</p>
+        </div>
+      </div>
     </footer>
 
     <script src="src/js/index.js"></script>
     <script src="src/js/components.js"></script>
     <script src="src/js/api.js"></script>
-</body>
-
+  </body>
 </html>

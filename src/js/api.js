@@ -41,7 +41,7 @@ const sampleCars = [
     price: 15.63,
     image: "/placeholder.svg?height=300&width=400",
   },
-]
+];
 
 // Sample testimonials data
 const sampleTestimonials = [
@@ -77,85 +77,87 @@ const sampleTestimonials = [
     rating: 5,
     image: "/placeholder.svg?height=40&width=40",
   },
-]
+];
 
 function loadCarData() {
-  const carsContainer = document.querySelector(".slider")
-  if (!carsContainer) return
+  const carsContainer = document.querySelector(".slider");
+  if (!carsContainer) return;
 
-  console.log("[v0] Loading car data")
+  console.log("[v0] Loading car data");
 
   // Cars are already in HTML, but this function can be used to dynamically load them
-  return sampleCars
+  return sampleCars;
 }
 
 function loadTestimonials() {
-  const testimonialsContainer = document.querySelector(".grid.md\\:grid-cols-4.gap-6")
-  if (!testimonialsContainer) return
+  const testimonialsContainer = document.querySelector(
+    ".grid.md\\:grid-cols-4.gap-6",
+  );
+  if (!testimonialsContainer) return;
 
-  console.log("[v0] Loading testimonials")
+  console.log("[v0] Loading testimonials");
 
-  return sampleTestimonials
+  return sampleTestimonials;
 }
 
 // Submit booking form
 async function submitBooking(data) {
-  console.log("[v0] Submitting booking:", data)
+  console.log("[v0] Submitting booking:", data);
 
   // Simulate API call
   return new Promise((resolve) => {
     setTimeout(() => {
-      console.log("[v0] Booking processed")
-      resolve({ success: true, bookingId: "TRV-" + Date.now() })
-    }, 1000)
-  })
+      console.log("[v0] Booking processed");
+      resolve({ success: true, bookingId: "TRV-" + Date.now() });
+    }, 1000);
+  });
 }
 
 // Submit contact form
 async function submitForm(data) {
-  console.log("[v0] Submitting contact form:", data)
+  console.log("[v0] Submitting contact form:", data);
 
   // Simulate API call
   return new Promise((resolve) => {
     setTimeout(() => {
-      console.log("[v0] Contact form processed")
-      resolve({ success: true })
-    }, 1000)
-  })
+      console.log("[v0] Contact form processed");
+      resolve({ success: true });
+    }, 1000);
+  });
 }
 
 // Fetch cars from API (if needed)
 async function fetchCars() {
   try {
-    console.log("[v0] Fetching cars from API")
+    console.log("[v0] Fetching cars from API");
     // Replace with actual API endpoint
-    const response = await fetch("/api/cars")
-    const data = await response.json()
-    return data
+    const response = await fetch("/api/cars");
+    const data = await response.json();
+    return data;
   } catch (error) {
-    console.error("[v0] Error fetching cars:", error)
-    return sampleCars
+    console.error("[v0] Error fetching cars:", error);
+    return sampleCars;
   }
 }
 
 // Fetch testimonials from API (if needed)
 async function fetchTestimonials() {
   try {
-    console.log("[v0] Fetching testimonials from API")
+    console.log("[v0] Fetching testimonials from API");
     // Replace with actual API endpoint
-    const response = await fetch("/api/testimonials")
-    const data = await response.json()
-    return data
+    const response = await fetch("/api/testimonials");
+    const data = await response.json();
+    return data;
   } catch (error) {
-    console.error("[v0] Error fetching testimonials:", error)
-    return sampleTestimonials
+    console.error("[v0] Error fetching testimonials:", error);
+    return sampleTestimonials;
   }
 }
 
 // Search cars by location, date, and guests
 function searchCars(location, checkIn, checkOut, guests) {
-  console.log("[v0] Searching cars:", { location, checkIn, checkOut, guests })
+  console.log("[v0] Searching cars:", { location, checkIn, checkOut, guests });
 
   // Filter logic can be added here
-  return sampleCars
+  return sampleCars;
 }

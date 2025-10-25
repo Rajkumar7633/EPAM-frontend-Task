@@ -16,9 +16,11 @@
 
 /* Global button hover: subtle side slide + lift */
 button {
-  transition: transform 0.25s cubic-bezier(0.4, 0, 0.2, 1),
-              box-shadow 0.25s cubic-bezier(0.4, 0, 0.2, 1),
-              background-color 0.25s ease, color 0.25s ease;
+  transition:
+    transform 0.25s cubic-bezier(0.4, 0, 0.2, 1),
+    box-shadow 0.25s cubic-bezier(0.4, 0, 0.2, 1),
+    background-color 0.25s ease,
+    color 0.25s ease;
 }
 
 button:hover {
@@ -28,11 +30,13 @@ button:hover {
 
 /* Accessibility: respect reduced motion */
 @media (prefers-reduced-motion: reduce) {
-  button, .hover-lift {
+  button,
+  .hover-lift {
     transition: none;
   }
 
-  button:hover, .hover-lift:hover {
+  button:hover,
+  .hover-lift:hover {
     transform: none;
     box-shadow: none;
   }
